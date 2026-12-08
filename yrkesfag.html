@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naturfag yrkesfag – eksamensforberedelse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-naering" viewBox="0 0 64 64"><circle cx="32" cy="34" r="24" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M32 34V10a24 24 0 0 1 21 12z" fill="#ffd84a" stroke="#14213d" stroke-width="2.5"/><path d="M32 34l21-12a24 24 0 0 1-3 26z" fill="#ff9aa8" stroke="#14213d" stroke-width="2.5"/><path d="M32 34l18 14a24 24 0 0 1-36 0z" fill="#8fd6a8" stroke="#14213d" stroke-width="2.5"/></symbol>
+ <symbol id="i-helse" viewBox="0 0 64 64"><path d="M32 56S8 42 8 24a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 18-24 32-24 32z" fill="#fff" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M14 32h10l4-8 6 16 4-8h12" fill="none" stroke="#ff6b4a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-tek" viewBox="0 0 64 64"><circle cx="18" cy="16" r="8" fill="#ffd84a" stroke="#14213d" stroke-width="3"/><path d="M8 58l8-26h32l8 26z" fill="#9fd4ff" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M12 45h40M20 32l-4 26M32 32v26M44 32l4 26" stroke="#14213d" stroke-width="2"/><path d="M46 4v18M40 10l6-6 6 6" fill="none" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="i-mikro" viewBox="0 0 64 64"><ellipse cx="26" cy="30" rx="16" ry="10" fill="#fff" stroke="#14213d" stroke-width="3" transform="rotate(-25 26 30)"/><path d="M38 22c6-4 10 0 16-4M14 40c-4 6-10 6-10 12" fill="none" stroke="#14213d" stroke-width="2.5" stroke-linecap="round"/><circle cx="46" cy="46" r="9" fill="#ff9aa8" stroke="#14213d" stroke-width="3"/><path d="M46 33v4M46 55v4M33 46h4M55 46h4" stroke="#14213d" stroke-width="2.5" stroke-linecap="round"/></symbol>
+ <symbol id="i-kjokken" viewBox="0 0 64 64"><path d="M8 30h48v6a18 18 0 0 1-18 18H26A18 18 0 0 1 8 36z" fill="#fff" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M4 30h56" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><path d="M22 22c0-6 6-6 6-12M34 22c0-6 6-6 6-12" fill="none" stroke="#14213d" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="42" r="3" fill="#ffd84a"/><circle cx="36" cy="44" r="4" fill="#ffd84a"/></symbol>
+ <symbol id="i-energi" viewBox="0 0 64 64"><path d="M36 4 14 36h16l-4 24 24-34H34z" fill="#ffd84a" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/></symbol>
+ <symbol id="i-strom" viewBox="0 0 64 64"><path d="M4 22c5-12 10-12 14 0s9 12 14 0 9-12 14 0 9 12 14 0" fill="none" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><path d="M4 46h56" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><rect x="22" y="40" width="20" height="12" rx="3" fill="#fff" stroke="#14213d" stroke-width="2.5"/><path d="M28 46h8M32 42v8" stroke="#14213d" stroke-width="2"/></symbol>
+ <symbol id="i-forsok" viewBox="0 0 64 64"><path d="M32 6v30" stroke="#14213d" stroke-width="3"/><path d="M20 6h24" stroke="#14213d" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="42" r="8" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M32 6 18 34" stroke="#14213d" stroke-width="2" stroke-dasharray="3 3"/><rect x="34" y="50" width="24" height="10" rx="2" fill="#9fd4ff" stroke="#14213d" stroke-width="2.5"/><path d="M42 50l4-8 4 8z" fill="#fff" stroke="#14213d" stroke-width="2"/></symbol>
+ <symbol id="i-materialer" viewBox="0 0 64 64"><circle cx="32" cy="32" r="7" fill="#ff6b4a" stroke="#14213d" stroke-width="2.5"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5" transform="rotate(-60 32 32)"/><circle cx="58" cy="32" r="3.5" fill="#14213d"/></symbol>
+</svg>
+
+<nav class="topnav" aria-label="Deler av nettsiden">
+ <a href="index.html">Felles</a><a href="pabygg.html">Påbygg</a><a href="yrkesfag.html" aria-current="page">Yrkesfag</a>
+</nav>
+<header class="band">
+ <div class="wrap">
+  <span class="when">Vg1 yrkesfag</span>
+  <h1>Naturfag yrkesfag</h1>
+  <p>Først kommer det som er likt for alle yrkesfag. Så velger du din retning. Bruk også <a href="index.html">fellessiden</a> for atommodellen, stivelse, klima og metode.</p>
+  <div class="choose">
+   <a href="#rm" style="--c:#ffc2b3"><b>Restaurant- og matfag →</b><span>Mikroorganismer og mattrygghet. Stoffer og reaksjoner på kjøkkenet.</span></a>
+   <a href="#el" style="--c:#ffd84a"><b>Elektro →</b><span>Elektrisk energi og effekt. Vekselstrøm, likestrøm, energilagring og virkningsgrad. Stoffer og strøm.</span></a>
+  </div>
+  <p class="kmlink">Kompetansemål hos Udir: <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv74" target="_blank" rel="noopener">Restaurant- og matfag</a> · <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv83" target="_blank" rel="noopener">Elektro og datateknologi</a></p>
+  <p class="sub">Likt for alle yrkesfag:</p>
+  <div class="tiles">
+   <a class="tile" href="#naering" style="--c:#ffe3a3"><svg><use href="#i-naering"/></svg>Næringsstoffer og kosthold</a>
+   <a class="tile" href="#helse" style="--c:#ff9aa8"><svg><use href="#i-helse"/></svg>Helse og livsstil</a>
+   <a class="tile star" href="#forsok" style="--c:#e3e8f0"><svg><use href="#i-forsok"/></svg>Forsøk: planpendel og is<small>Sammen med stivelse</small></a>
+   <a class="tile" href="#teknologi" style="--c:#8fd6a8"><svg><use href="#i-tek"/></svg>Teknologi og bærekraft</a>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Temaer">
+ <a href="#naering">Næringsstoffer</a><a href="#helse">Helse</a><a href="#teknologi">Teknologi</a><a href="#forsok">Forsøk</a><a href="#mikro">RM: Mikroorganismer</a><a href="#kjokken">RM: Kjøkkenkjemi</a><a href="#energi">EL: Energi og effekt</a><a href="#strom">EL: AC/DC og lagring</a><a href="#materialer">EL: Stoffer og strøm</a>
+</nav>
+
+<main>
+<!-- NÆRINGSSTOFFER -->
+<section id="naering" class="band" style="--c:#ffe3a3"><div class="wrap">
+ <div class="head"><svg><use href="#i-naering"/></svg><h2>Næringsstoffer og kosthold</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> gjøre rede for funksjonene til noen næringsstoffer, og drøfte hvorfor et variert kosthold er viktig for helse og bærekraft</p>
+ <p class="kort">Det finnes seks næringsstoffer. Tre gir <b>energi</b>: karbohydrater, fett og protein. Tre gir <b>ikke energi</b>, men kroppen trenger dem: vitaminer, mineraler og vann.</p>
+ <div class="grid2">
+  <div class="box"><h3>Energigivende</h3>
+   <table class="stack"><thead><tr><th>Næringsstoff</th><th>Energi</th><th>Jobb i kroppen</th><th>Finnes i</th></tr></thead><tbody>
+    <tr><td><b>Karbohydrater</b></td><td>17 kJ/g</td><td>Rask energi. Fiber gir metthet og god fordøyelse.</td><td>Brød, pasta, ris, potet, frukt</td></tr>
+    <tr><td><b>Fett</b></td><td>37 kJ/g</td><td>Energilager, isolasjon, frakter vitamin A, D, E og K.</td><td>Smør, olje, fisk, nøtter</td></tr>
+    <tr><td><b>Protein</b></td><td>17 kJ/g</td><td>Byggestein: muskler, enzymer, hormoner, antistoffer.</td><td>Kjøtt, fisk, egg, melk, bønner</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px"><b>Celleånding:</b> glukose + oksygen → karbondioksid + vann + energi. Slik får cellene energi fra maten.</p>
+  </div>
+  <div class="box"><h3>Ikke-energigivende</h3><dl>
+   <dt>Vitaminer</dt><dd><b>Fettløselige:</b> A (syn), D (bein, fra sol og fisk), E, K (blodet levrer seg). <b>Vannløselige:</b> B (energiomsetning) og C (immunforsvar, frukt og grønt). Vannløselige vitaminer lekker ut i kokevannet.</dd>
+   <dt>Mineraler</dt><dd>Kalsium (bein og tenner), jern (frakter oksygen i blodet), jod (stoffskiftet), natrium (salt – ikke for mye).</dd>
+   <dt>Vann</dt><dd>Over halve kroppen er vann. Frakter næring og kjøler kroppen når vi svetter.</dd>
+  </dl></div>
+ </div>
+ <div class="grid2 mt">
+  <div class="box"><h3>Regn ut energien i en matrett</h3>
+   <div class="row"><label class="f">Karbohydrater (g)<input id="gk" type="number" min="0" value="60"></label><label class="f">Fett (g)<input id="gf" type="number" min="0" value="20"></label><label class="f">Protein (g)<input id="gp" type="number" min="0" value="30"></label></div>
+   <div class="out" id="kjout" aria-live="polite"></div>
+   <div class="split" id="esplit" aria-hidden="true"></div>
+   <p id="eanb" style="font-size:15px;color:var(--mut)"></p>
+  </div>
+  <div class="box"><h3>Variert og bærekraftig kosthold</h3>
+   <p><b>Anbefalt fordeling av energien:</b> karbohydrater 45–60 %, fett 25–40 %, protein 10–20 %.</p>
+   <p><b>Tallerkenmodellen:</b> omtrent en tredel grønnsaker, en tredel karbohydrater (helst grove) og en tredel protein.</p>
+   <ul><li>Mer grønnsaker, frukt, belgvekster og fisk</li><li>Mindre rødt og bearbeidet kjøtt, sukker og salt</li><li>Kortreist mat og sesongvarer</li><li>Mindre matsvinn</li></ul>
+   <p>Et slikt kosthold er bra både for helsa og for klimaet.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvilke næringsstoffer gir energi, og hvor mye?</summary><p>Karbohydrater 17 kJ/g, fett 37 kJ/g og protein 17 kJ/g. Vitaminer, mineraler og vann gir ikke energi.</p></details>
+ <details><summary>Hvorfor bør du dampe grønnsaker i stedet for å koke dem lenge?</summary><p>C- og B-vitaminer er vannløselige og lekker ut i kokevannet. C-vitamin tåler også dårlig varme.</p></details>
+ <div class="box songs mt" data-t="naering"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- HELSE -->
+<section id="helse" class="band" style="--c:#ff9aa8"><div class="wrap">
+ <div class="head"><svg><use href="#i-helse"/></svg><h2>Helse og livsstil</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> drøfte aktuelle spørsmål om helse og livsstil, og vurdere hvor pålitelig informasjon fra ulike kilder er</p>
+ <p class="kort">God helse er ikke bare å være frisk. Verdens helseorganisasjon sier at helse er <b>fysisk, psykisk og sosialt</b> velvære.</p>
+ <div class="grid2">
+  <div class="box"><h3>Livsstilssykdommer</h3>
+   <p>Sykdommer som henger sammen med hvordan vi lever: <b>type 2-diabetes</b>, <b>hjerte- og karsykdommer</b>, noen typer <b>kreft</b> og <b>overvekt</b>.</p>
+   <p><b>Risikofaktorer:</b> røyking, mye alkohol, lite bevegelse, usunt kosthold, lite søvn og stress.</p>
+   <p><b>Fysisk aktivitet:</b> voksne bør være moderat aktive 150–300 minutter i uka, eller harde økter 75–150 minutter.</p>
+   <p><b>KMI (BMI)</b> = vekt (kg) ÷ høyde² (m). 18,5–25 regnes som normalvekt. KMI skiller ikke mellom muskler og fett, så den sier ikke alt.</p>
+   <p><b>Spiseforstyrrelser</b> (anoreksi, bulimi, overspising) er alvorlige sykdommer som trenger hjelp.</p>
+  </div>
+  <div class="box"><h3>Kan du stole på helseråd fra TikTok?</h3>
+   <ol><li><b>Hvem</b> står bak? Lege, forsker, influenser?</li><li>Prøver de å <b>selge</b> noe?</li><li>Viser de til <b>forskning</b>, eller bare til egne erfaringer?</li><li>Sier <b>Helsedirektoratet</b>, helsenorge.no eller Mattilsynet det samme?</li><li>Høres det for godt ut til å være sant? «Gå ned 10 kilo på en uke!»</li></ol>
+   <p>Ett eksempel er ikke bevis. Mange studier som peker samme vei, er sterkere.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Nevn tre livsstilssykdommer og tre ting som kan forebygge dem.</summary><p>Type 2-diabetes, hjerte- og karsykdom og noen typer kreft. Forebygging: fysisk aktivitet, sunt og variert kosthold, ikke røyke.</p></details>
+ <details><summary>Hvordan vurderer du om et helseråd på nett er til å stole på?</summary><p>Sjekk hvem som står bak, om de selger noe, om de viser til forskning, og om offentlige kilder sier det samme.</p></details>
+ <div class="box songs mt" data-t="helse"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- TEKNOLOGI -->
+<section id="teknologi" class="band" style="--c:#8fd6a8"><div class="wrap">
+ <div class="head"><svg><use href="#i-tek"/></svg><h2>Teknologi og bærekraft</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> utforske og presentere teknologi knyttet til utdanningsprogrammet, og vurdere den i et bærekraftperspektiv</p>
+ <p class="kort">Energi kan ikke lages eller forsvinne – den går bare over til andre former (<b>energibevaring</b>). Bærekraftig teknologi bruker fornybar energi og sløser minst mulig.</p>
+ <div class="grid2">
+  <div class="box"><h3>Energikilder</h3>
+   <p><b>Fornybare:</b> vannkraft, vindkraft, solenergi, bioenergi. De tar ikke slutt.</p>
+   <p><b>Ikke-fornybare:</b> kull, olje og gass (fossile). Slipper ut CO₂ og tar slutt.</p>
+   <dl>
+    <dt>Solcelle</dt><dd>Gjør sollys direkte om til <b>strøm</b>.</dd>
+    <dt>Solfanger</dt><dd>Gjør sollys om til <b>varme</b>, for eksempel varmt vann.</dd>
+    <dt>Varmepumpe</dt><dd>Henter varme fra luft, sjø eller jord og flytter den inn. 1 kWh strøm kan gi 3–4 kWh varme.</dd>
+    <dt>Bioenergi</dt><dd>Energi fra biomasse: ved, flis, biogass fra matavfall og møkk.</dd>
+   </dl>
+  </div>
+  <div class="box"><h3>Slik vurderer du teknologi</h3>
+   <ul><li><b>Miljø:</b> utslipp, ressursbruk, avfall, kan den gjenvinnes?</li><li><b>Økonomi:</b> hva koster den, og hva sparer den?</li><li><b>Sosialt:</b> hvem får nytte av den? Er arbeidsforholdene i produksjonen gode?</li></ul>
+   <p><b>Eksempler fra yrkene:</b></p>
+   <p><span class="tag">Restaurant og mat</span>Induksjonstopp, kjøl og frys med naturlige kuldemedier, varmegjenvinning, biogass av matavfall.</p>
+   <p><span class="tag">Elektro</span>Solceller, varmepumper, smarte strømsystemer, LED-belysning, elbillading.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hva er forskjellen på solcelle og solfanger?</summary><p>Solcellen lager strøm. Solfangeren lager varme.</p></details>
+ <details><summary>Hvorfor regnes varmepumpe som bærekraftig?</summary><p>Den gir 3–4 ganger mer varme enn strømmen den bruker, fordi den henter varme fra omgivelsene.</p></details>
+ <div class="box songs mt" data-t="teknologi"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- FORSØK -->
+<section id="forsok" class="band" style="--c:#c9d2e0"><div class="wrap">
+ <div class="head"><svg><use href="#i-forsok"/></svg><h2>Forsøk: planpendel og issmelting</h2></div>
+ <p class="kort">Dere har gjort tre forsøk: påvisning av stivelse, planpendel og is som smelter på land og i vann. Stivelse står på <a href="index.html#stivelse">fellessiden</a>. Her er de to andre.</p>
+ <div class="grid2">
+  <div class="box"><h3>Planpendel</h3>
+   <p><b>Hva:</b> Et lodd i en snor svinger fram og tilbake. Vi finner ut hva som bestemmer <b>svingetiden</b> (tiden for én hel svingning).</p>
+   <ol><li>Mål tiden for 10 svingninger og del på 10. Det gir mindre feil enn å måle én.</li><li>Endre én ting om gangen: lengden, massen på loddet, eller hvor langt ut du slipper.</li></ol>
+   <p><b>Resultat:</b> Bare <b>lengden på snora</b> endrer svingetiden. Lengre snor = lengre svingetid. Massen betyr ikke noe (for små utslag).</p>
+   <p><b>Formel:</b> T = 2π · √(L / g), der L er lengden og g = 9,81 m/s².</p>
+   <p><b>Energi:</b> Øverst har loddet mest stillingsenergi. Nederst har det mest bevegelsesenergi.</p>
+   <p><b>Feilkilder:</b> reaksjonstid på stoppeklokka, unøyaktig måling av lengden, luftmotstand.</p>
+  </div>
+  <div class="box"><h3>Is som smelter på land og i vann</h3>
+   <p><b>Hva:</b> To skåler med vann. I den ene ligger isen på en «øy» (land). I den andre flyter isen i vannet. Vi merker vannstanden før isen smelter.</p>
+   <p><b>Resultat:</b></p>
+   <ul><li><b>Is på land:</b> vannstanden <b>stiger</b>. Vannet renner ut i «havet».</li><li><b>Is i vann:</b> vannstanden blir nesten <b>lik</b>. Isen fortrengte allerede like mye vann som den veier.</li></ul>
+   <p><b>I virkeligheten:</b> Grønland og Antarktis er is på land → havet stiger. Havisen i Arktis flyter. Men når den smelter, blir det mindre hvit is som speiler sollyset bort, og havet blir varmere.</p>
+   <p><b>Feilkilder:</b> vann som fordamper, unøyaktig merking, vann som renner over kanten.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor måler vi 10 svingninger i stedet for 1?</summary><p>Reaksjonstiden vår gir feil. Når vi deler på 10, blir feilen 10 ganger mindre.</p></details>
+ <details><summary>Hva skjer med svingetiden hvis vi bruker et tyngre lodd?</summary><p>Ingenting. Svingetiden avhenger bare av lengden (og tyngdekraften).</p></details>
+ <div class="box songs" data-t="forsok" style="margin-top:20px"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- ===== RESTAURANT- OG MATFAG ===== -->
+<div id="rm" class="band" style="background:#ffc2b3;color:#14213d"><div class="wrap"><h2 style="margin:0">Restaurant- og matfag</h2><p style="margin:6px 0 0">Mikroorganismer og mattrygghet · Stoffer og reaksjoner på kjøkkenet</p><p style="margin:6px 0 0;font-size:15px"><a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv74" target="_blank" rel="noopener">Se kompetansemålene for restaurant- og matfag hos Udir →</a></p></div></div>
+
+<section id="mikro" class="band" style="--c:#ffc2b3"><div class="wrap">
+ <div class="head"><svg><use href="#i-mikro"/></svg><h2>Mikroorganismer og mattrygghet</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> gjøre rede for mattrygghet og betydningen av mikroorganismer i matproduksjon, for driftshygiene og ved behandling av mat</p>
+ <p class="kort">Mikroorganismer er så små at vi trenger mikroskop for å se dem: <b>bakterier</b>, <b>virus</b> og <b>sopp</b>. Noen er nyttige, andre gjør oss syke.</p>
+ <div class="grid2">
+  <div class="box"><h3>Nyttige og farlige</h3>
+   <p><b>Nyttige:</b> gjær (brød, øl), melkesyrebakterier (yoghurt, ost, surkål), muggsopp i blåmuggost.</p>
+   <p><b>Farlige i mat:</b> <i>Salmonella</i> og <i>Campylobacter</i> (rå kylling, egg), <i>Listeria</i> (kan vokse i kjøleskapet), <i>E. coli</i> (kjøttdeig), norovirus (smitter via hender).</p>
+   <h3>Hva bakterier trenger</h3>
+   <ul><li>Næring og fuktighet</li><li>Riktig temperatur – de vokser raskest mellom ca. 4 og 60 °C</li><li>Tid – under gode forhold kan de dele seg hvert 20. minutt</li><li>Passe pH – syre (eddik) hemmer mange bakterier</li></ul>
+  </div>
+  <div class="box"><h3>Slik holder du maten trygg</h3>
+   <ul><li><b>Kjøl:</b> kjøleskapet skal holde maks 4 °C.</li><li><b>Varm:</b> stek kylling og kjøttdeig gjennomstekt (ca. 75 °C i kjernen). Varmhold over 60 °C.</li><li><b>Kjøl ned raskt</b> etter koking.</li><li><b>Hold rent:</b> vask hendene, egne skjærebrett for rått kjøtt og grønt – unngå <b>krysskontaminering</b>.</li><li><b>Internkontroll (IK-mat / HACCP):</b> kartlegge farer og ha rutiner for temperatur, renhold og sporing.</li></ul>
+   <h3>Kroppen forsvarer seg</h3>
+   <p><b>Immunforsvaret</b> lager antistoffer. <b>Vaksiner</b> trener immunforsvaret. <b>Antibiotika</b> virker bare på bakterier, ikke på virus. Feil bruk gir resistente bakterier.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor er det farlig å bruke samme skjærebrett til rå kylling og salat?</summary><p>Bakterier fra kyllingen (for eksempel Salmonella eller Campylobacter) kan smitte over til salaten, som ikke varmebehandles. Det kalles krysskontaminering.</p></details>
+ <details><summary>Hvorfor hjelper ikke antibiotika mot omgangssyke (norovirus)?</summary><p>Antibiotika virker bare på bakterier. Norovirus er et virus.</p></details>
+ <div class="box songs mt" data-t="mikro"><h3>Sanger</h3></div>
+</div></section>
+
+<section id="kjokken" class="band" style="--c:#ffe3a3"><div class="wrap">
+ <div class="head"><svg><use href="#i-kjokken"/></svg><h2>Stoffer og reaksjoner på kjøkkenet</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> utforske egenskaper og reaksjoner til noen stoffer og blandinger som er relevante for utdanningsprogrammet</p>
+ <p class="kort">Matlaging er kjemi. Når du kjenner stoffene, forstår du hvorfor oppskriften virker.</p>
+ <div class="grid2">
+  <div class="box"><h3>Blandinger</h3><dl>
+   <dt>Polare og upolare stoffer – «likt løser likt»</dt><dd>Vann er polart og løser salt og sukker. Fett og olje er upolare og blander seg ikke med vann.</dd>
+   <dt>Emulsjon</dt><dd>Små dråper av fett i vann (eller omvendt). Majones og hollandaise holdes sammen av <b>lecitin</b> i eggeplomme – en emulgator.</dd>
+   <dt>Løsning</dt><dd>Et stoff løst helt opp i et annet, for eksempel saltlake.</dd>
+  </dl>
+  <p><b>Påvisning av stivelse</b> med jod står på <a href="index.html#stivelse">fellessiden</a>.</p></div>
+  <div class="box"><h3>Reaksjoner</h3><dl>
+   <dt>Koagulering</dt><dd>Proteiner stivner av varme eller syre: egg som stekes, ost og yoghurt.</dd>
+   <dt>Gelatinering</dt><dd>Stivelse sveller i varm væske og gjør sausen tykk.</dd>
+   <dt>Maillard-reaksjon</dt><dd>Protein og sukker gir brun farge og god smak ved steking: brødskorpe, stekt kjøtt.</dd>
+   <dt>Karamellisering</dt><dd>Sukker som varmes, blir brunt og får ny smak.</dd>
+   <dt>Syre og base</dt><dd>Natron (base) og syre gir CO₂-gass som får kaker til å heve. Syre (eddik, sitron) hemmer bakterier.</dd>
+  </dl></div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor skiller majonesen seg av og til?</summary><p>Olje og vann vil ikke blande seg. Hvis oljen tilsettes for fort, klarer ikke emulgatoren i eggeplommen å holde dråpene adskilt.</p></details>
+ <details><summary>Hva skjer med egget når det stekes?</summary><p>Proteinene koagulerer – de endrer form og stivner. Det kan ikke gå tilbake.</p></details>
+ <div class="box songs mt" data-t="kjokken"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- ===== ELEKTRO ===== -->
+<div id="el" class="band" style="background:#ffd84a;color:#14213d"><div class="wrap"><h2 style="margin:0">Elektro</h2><p style="margin:6px 0 0">Elektrisk energi og effekt · Vekselstrøm, likestrøm og energilagring · Stoffer og strøm</p><p style="margin:6px 0 0;font-size:15px"><a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv83" target="_blank" rel="noopener">Se kompetansemålene for elektro hos Udir →</a></p></div></div>
+
+<section id="energi" class="band" style="--c:#ffd84a"><div class="wrap">
+ <div class="head"><svg><use href="#i-energi"/></svg><h2>Elektrisk energi og effekt</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> gjøre rede for sammenhenger mellom elektrisk energi og effekt, og presentere noen energieffektive løsninger i bygninger</p>
+ <p class="kort"><b>Effekt</b> er hvor fort energi brukes (watt). <b>Energi</b> er effekt ganget med tid (kilowattimer). Det er energien du betaler for.</p>
+ <div class="grid2">
+  <div class="box"><h3>Formlene</h3>
+   <p class="formel">U = R · I</p><p><b>Ohms lov.</b> Spenning (volt, V) = resistans (ohm, Ω) × strøm (ampere, A).</p>
+   <p class="formel">P = U · I</p><p><b>Effekt</b> (watt, W) = spenning × strøm. Eksempel: 230 V · 10 A = 2300 W.</p>
+   <p class="formel">E = P · t</p><p><b>Energi</b> (kWh) = effekt (kW) × tid (timer). En panelovn på 1000 W i 3 timer bruker 3 kWh.</p>
+  </div>
+  <div class="box"><h3>Regn ut strømforbruket</h3>
+   <div class="row"><label class="f">Apparat<select id="epre"><option value="">Velg …</option><option value="8">LED-pære 8 W</option><option value="60">Glødepære 60 W</option><option value="1000" selected>Panelovn 1000 W</option><option value="2000">Vannkoker 2000 W</option><option value="7400">Elbillader 7,4 kW</option></select></label></div>
+   <div class="row"><label class="f">Effekt (W)<input id="ep" type="number" min="0" value="1000"></label><label class="f">Timer per dag<input id="et" type="number" min="0" step="0.5" value="3"></label><label class="f">Pris (kr/kWh)<input id="epr" type="number" min="0" step="0.1" value="1"></label></div>
+   <div class="out" id="eout" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="box mt"><h3>Energieffektive løsninger i bygg</h3>
+  <ul><li><b>Varmepumpe</b> i stedet for panelovner – bruker en tredel til en firedel av strømmen.</li><li><b>LED-lys</b> bruker rundt 80–90 % mindre strøm enn glødepærer for samme lys.</li><li><b>Styring og smarthus:</b> termostater, tidsur, bevegelsessensorer og senke temperaturen om natta.</li><li><b>Varmegjenvinning</b> i ventilasjonsanlegget.</li><li><b>Solceller</b> på taket og batteri for å lagre strømmen.</li><li><b>Energimerking</b> (A–G) viser hvor energieffektivt et bygg eller apparat er.</li></ul>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>En vannkoker på 2000 W står på i 6 minutter. Hvor mye energi bruker den?</summary><p>2 kW · 0,1 t = 0,2 kWh.</p></details>
+ <details><summary>Hva er forskjellen på effekt og energi?</summary><p>Effekt er hvor fort energien brukes (W). Energi er hvor mye som brukes totalt (kWh = kW · timer).</p></details>
+ <div class="box songs mt" data-t="energi"><h3>Sanger</h3></div>
+</div></section>
+
+<section id="strom" class="band" style="--c:#8fbaff"><div class="wrap">
+ <div class="head"><svg><use href="#i-strom"/></svg><h2>Vekselstrøm, likestrøm og energilagring</h2></div>
+ <p class="goal"><b>Kompetansemål (kort fortalt):</b> bruke begrepene vekselstrømteknologi, likestrømsteknologi, energilagring og virkningsgrad til å beskrive og drøfte metoder for bærekraftig energiproduksjon</p>
+ <p class="kort">Strømmen i stikkontakten er <b>vekselstrøm</b>. Batterier og solceller gir <b>likestrøm</b>. Mye av fremtidens teknologi handler om å gjøre om mellom dem og lagre energien.</p>
+ <div class="grid2">
+  <div class="box"><h3>AC og DC</h3>
+   <table class="stack"><thead><tr><th></th><th>Vekselstrøm (AC)</th><th>Likestrøm (DC)</th></tr></thead><tbody>
+    <tr><td><b>Hva</b></td><td>Strømmen skifter retning hele tida. 50 Hz i Norge.</td><td>Strømmen går én vei.</td></tr>
+    <tr><td><b>Kommer fra</b></td><td>Generator i kraftverk, stikkontakten (230 V)</td><td>Batteri, solcelle</td></tr>
+    <tr><td><b>Fordel</b></td><td>Lett å endre spenning med <b>transformator</b>. Bra for lange avstander.</td><td>Kan lagres i batteri. Brukes i elektronikk og elbiler.</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px"><b>Likeretter</b> gjør AC om til DC (mobillader). <b>Inverter / vekselretter</b> gjør DC om til AC (solcelleanlegg).</p>
+  </div>
+  <div class="box"><h3>Virkningsgrad</h3>
+   <p class="formel">η = nyttig energi ÷ tilført energi</p>
+   <p>Oppgis i prosent. Resten blir som regel varme.</p>
+   <ul><li>Vannkraftverk: ca. 90 %</li><li>Elmotor: ca. 90 %</li><li>Solcellepanel: ca. 20 %</li><li>Bensinmotor: ca. 25–30 %</li><li>Glødepære: bare ca. 5 % blir lys</li></ul>
+  </div>
+ </div>
+ <div class="grid2 mt">
+  <div class="box"><h3>Energilagring</h3><ul>
+   <li><b>Batteri</b> (litium-ion): elbiler, hjem med solceller. Kjemisk energi.</li>
+   <li><b>Pumpekraft og vannmagasin:</b> vannet lagres høyt oppe og slippes når vi trenger strøm. Stillingsenergi.</li>
+   <li><b>Hydrogen:</b> lages fra vann med <b>elektrolyse</b> og brukes senere i brenselceller.</li>
+   <li><b>Varmelagring:</b> varmtvannsbereder og fjernvarme.</li>
+  </ul></div>
+  <div class="box"><h3>Bærekraftig energiproduksjon</h3>
+   <p>Omtrent 90 % av strømmen i Norge kommer fra <b>vannkraft</b>. Vind og sol øker. Sol og vind varierer med været, så vi trenger <b>lagring</b> og et smart <b>strømnett</b> for å jevne ut.</p>
+   <p><b>Drøft:</b> vindkraft gir fornybar strøm, men tar natur. Solceller gir strøm lokalt, men produksjonen bruker ressurser. Hva er best der du bor?</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor sendes strøm over lange avstander med høy spenning?</summary><p>Med høy spenning trengs mindre strøm for samme effekt. Da blir varmetapet i ledningene mindre. Transformatorer endrer spenningen, og det går bare med vekselstrøm.</p></details>
+ <details><summary>En motor får 1000 J og gir 900 J bevegelsesenergi. Hva er virkningsgraden?</summary><p>900 ÷ 1000 = 0,9 = 90 %. Resten (100 J) blir varme.</p></details>
+ <div class="box songs mt" data-t="strom"><h3>Sanger</h3></div>
+</div></section>
+
+<section id="materialer" class="band" style="--c:#c9d2e0"><div class="wrap">
+ <div class="head"><svg><use href="#i-materialer"/></svg><h2>Stoffer og strøm</h2></div>
+ <p class="kort">Alt er laget av <b>atomer</b>. Hvordan elektronene beveger seg, avgjør om et stoff leder strøm. Det er grunnlaget for alt en elektriker jobber med.</p>
+ <div class="grid2">
+  <div class="box"><h3>Fra atom til strøm</h3><dl>
+   <dt>Atom</dt><dd>Kjerne med protoner (+) og nøytroner, og elektroner (–) rundt.</dd>
+   <dt>Ion</dt><dd>Et atom som har gitt fra seg eller tatt opp elektroner, og fått ladning.</dd>
+   <dt>Elektrisitet</dt><dd>Energi fra ladninger. Strøm er elektroner i bevegelse.</dd>
+   <dt>Metallbinding</dt><dd>I metaller er elektronene frie til å bevege seg. Derfor leder metaller strøm og varme godt.</dd>
+   <dt>Ledere og isolatorer</dt><dd>Kobber og aluminium leder strøm (kabler). Plast, gummi, glass og tre leder dårlig (isolasjon).</dd>
+   <dt>Legering</dt><dd>Blanding av metaller med nye egenskaper: messing (kobber + sink), stål (jern + karbon).</dd>
+  </dl></div>
+  <div class="box"><h3>Spenningsrekka, batteri og korrosjon</h3>
+   <p><b>Spenningsrekka</b> ordner metallene etter hvor lett de gir fra seg elektroner. <b>Uedle</b> metaller (sink, jern) gir lett fra seg elektroner. <b>Edle</b> metaller (gull, sølv, platina) gjør det nesten ikke.</p>
+   <p><b>Batteri:</b> to ulike metaller koblet sammen – det uedleste gir fra seg elektroner, og det går en strøm. Derfor fungerer batterier.</p>
+   <p><b>Korrosjon</b> (rust, irr) er når metall reagerer med oksygen og vann. Beskytt med maling, fett, riktig materialvalg eller en <b>offeranode</b> av sink.</p>
+   <p><b>Tungmetaller</b> som bly, kadmium og kvikksølv er miljøgifter. Batterier og elektronikk må leveres som farlig avfall.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor leder kobber strøm, men ikke plast?</summary><p>I kobber er elektronene frie til å bevege seg (metallbinding). I plast er elektronene bundet fast i molekylene.</p></details>
+ <details><summary>Hvorfor må brukte batterier leveres som farlig avfall?</summary><p>De kan inneholde tungmetaller og andre stoffer som er giftige for natur og mennesker. Metallene kan også gjenvinnes.</p></details>
+ <div class="box songs mt" data-t="materialer"><h3>Sanger</h3></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap"><p>Se også: <a href="index.html">Felles</a> · <a href="pabygg.html">Påbygg</a></p><p>Lykke til på eksamen!</p></div></footer>
+
+<script src="sanger.js"></script>
+<script>
+{
+const nb = (x, d = 1) => x.toLocaleString('nb-NO', {maximumFractionDigits: d});
+const num = id => Math.max(0, parseFloat(document.getElementById(id).value) || 0);
+
+/* Energi i mat */
+const kjout = document.getElementById('kjout'), esplit = document.getElementById('esplit'), eanb = document.getElementById('eanb');
+const calcK = () => {
+  const k = num('gk') * 17, f = num('gf') * 37, p = num('gp') * 17, sum = k + f + p;
+  kjout.textContent = `${nb(sum, 0)} kJ (ca. ${nb(sum / 4.184, 0)} kcal)`;
+  if (!sum) { esplit.innerHTML = ''; eanb.textContent = ''; return; }
+  const pc = [k, f, p].map(v => Math.round(v / sum * 100));
+  esplit.innerHTML = [['Karbo', pc[0], '#ffd84a'], ['Fett', pc[1], '#ff9aa8'], ['Protein', pc[2], '#8fd6a8']]
+    .map(([n, v, c]) => `<div style="width:${v}%;background:${c}">${v >= 12 ? n + ' ' + v + ' %' : ''}</div>`).join('');
+  eanb.textContent = `Karbohydrater ${pc[0]} %, fett ${pc[1]} %, protein ${pc[2]} % av energien. Anbefalt: 45–60 %, 25–40 % og 10–20 %.`;
+};
+for (const id of ['gk', 'gf', 'gp']) document.getElementById(id).addEventListener('input', calcK);
+calcK();
+
+/* Strømforbruk */
+const eout = document.getElementById('eout'), epre = document.getElementById('epre');
+const calcE = () => {
+  const P = num('ep'), t = num('et'), pr = num('epr');
+  const dag = P / 1000 * t, aar = dag * 365;
+  eout.innerHTML = '';
+  eout.append(`${nb(dag, 2)} kWh per dag`);
+  const s = document.createElement('small');
+  s.textContent = `E = P · t = ${nb(P / 1000, 3)} kW · ${nb(t)} t. Per år: ${nb(aar, 0)} kWh ≈ ${nb(aar * pr, 0)} kr.`;
+  eout.append(s);
+};
+epre.addEventListener('change', () => { if (epre.value) { document.getElementById('ep').value = epre.value; calcE(); } });
+for (const id of ['ep', 'et', 'epr']) document.getElementById(id).addEventListener('input', calcE);
+calcE();
+}
+</script>
+</body>
+</html>

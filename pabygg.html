@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naturfag påbygg – eksamensforberedelse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-bigbang" viewBox="0 0 64 64"><circle cx="32" cy="32" r="8" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M32 4v12M32 48v12M4 32h12M48 32h12M12 12l9 9M43 43l9 9M52 12l-9 9M21 43l-9 9" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><circle cx="52" cy="30" r="2.5" fill="#14213d"/><circle cx="14" cy="40" r="2" fill="#14213d"/></symbol>
+ <symbol id="i-organisk" viewBox="0 0 64 64"><path d="M10 40 22 24l14 16 14-16" fill="none" stroke="#14213d" stroke-width="3.5" stroke-linejoin="round"/><circle cx="10" cy="40" r="5" fill="#14213d"/><circle cx="22" cy="24" r="5" fill="#14213d"/><circle cx="36" cy="40" r="5" fill="#14213d"/><circle cx="50" cy="24" r="5" fill="#14213d"/><g fill="#fff" stroke="#14213d" stroke-width="2"><circle cx="22" cy="10" r="4"/><circle cx="36" cy="54" r="4"/><circle cx="50" cy="10" r="4"/><circle cx="10" cy="54" r="4"/><circle cx="58" cy="34" r="4"/></g></symbol>
+ <symbol id="i-em" viewBox="0 0 64 64"><path d="M4 32c4-14 8-14 12 0s8 14 12 0 6-14 9 0 5 14 8 0 4-12 6 0 3 10 5 0" fill="none" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="12" r="6" fill="#fff" stroke="#14213d" stroke-width="3"/></symbol>
+ <symbol id="i-bolger" viewBox="0 0 64 64"><path d="M32 30v28M24 58h16" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="26" r="5" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M22 16a14 14 0 0 0 0 20M42 16a14 14 0 0 1 0 20M14 8a26 26 0 0 0 0 36M50 8a26 26 0 0 1 0 36" fill="none" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="i-radio" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27" fill="#fff" stroke="#14213d" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#14213d"/><path d="M32 25 22 8a27 27 0 0 1 20 0zM38 36l17 10a27 27 0 0 1-10 17zM26 36 9 46a27 27 0 0 0 10 17z" fill="#14213d"/></symbol>
+ <symbol id="i-dna" viewBox="0 0 64 64"><path d="M18 4c0 18 28 20 28 28S18 46 18 60M46 4c0 18-28 20-28 28s28 14 28 28" fill="none" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><path d="M22 12h20M26 20h12M26 44h12M22 52h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+ <symbol id="i-miljo" viewBox="0 0 64 64"><path d="M6 46c6-6 12-6 18 0-6 6-12 6-18 0z" fill="#fff" stroke="#14213d" stroke-width="2.5"/><path d="M26 34c8-8 16-8 24 0-8 8-16 8-24 0z" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M50 34l8-6v12z" fill="#14213d"/><circle cx="31" cy="33" r="2" fill="#14213d"/><circle cx="40" cy="14" r="5" fill="#ff6b4a"/><circle cx="18" cy="24" r="3" fill="#ff6b4a"/><circle cx="12" cy="44" r="2" fill="#ff6b4a"/></symbol>
+ <symbol id="i-bio" viewBox="0 0 64 64"><circle cx="28" cy="34" r="18" fill="#fff" stroke="#14213d" stroke-width="3"/><circle cx="28" cy="34" r="8" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="5 3"/><circle cx="44" cy="14" r="6" fill="none" stroke="#14213d" stroke-width="3"/><circle cx="54" cy="22" r="6" fill="none" stroke="#14213d" stroke-width="3"/><path d="m40 24 9-14M44 30l14-4" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="i-forsok" viewBox="0 0 64 64"><path d="M24 6h16M27 6v34a5 5 0 0 0 10 0V6" fill="#fff" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M27 26h10v14a5 5 0 0 1-10 0z" fill="#9fd4ff"/><path d="M8 58h48" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
+</svg>
+
+<nav class="topnav" aria-label="Deler av nettsiden">
+ <a href="index.html">Felles</a><a href="pabygg.html" aria-current="page">Påbygg</a><a href="yrkesfag.html">Yrkesfag</a>
+</nav>
+<header class="band">
+ <div class="wrap">
+  <span class="when">Påbygg til generell studiekompetanse</span>
+  <h1>Naturfag påbygg</h1>
+  <p>Her er det som er eget for påbygg. Bruk også <a href="index.html">fellessiden</a> for atommodellen, påvisning av stivelse, klima og metode.</p>
+  <p class="kmlink">Kompetansemål hos Udir: <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv68" target="_blank" rel="noopener">Naturfag, Vg3 påbygging til generell studiekompetanse</a></p>
+  <div class="box" style="background:#22335a;color:#fff;margin-top:20px">
+   <h3 style="margin-top:0">Slik er en muntlig eksamen ofte bygd opp</h3>
+   <p style="color:#cdd6ea;margin:0">1) En <b style="color:#fff">oppgave</b> du har forberedt og presenterer. 2) Et <b style="color:#fff">forsøk</b> du forklarer: hva, hvordan, resultat og feilkilder. 3) En <b style="color:#fff">uforberedt del</b> der sensor spør om et annet tema. Derfor må du kunne litt om alt. Sjekk detaljene med skolen din.</p>
+  </div>
+  <div class="tiles">
+   <a class="tile star" href="#pforsok" style="--c:#e3e8f0"><svg><use href="#i-forsok"/></svg>Forsøkene<small>Stivelse og radioaktivitet – viktigst</small></a>
+   <a class="tile star" href="#radio" style="--c:#ffd84a"><svg><use href="#i-radio"/></svg>Radioaktivitet</a>
+   <a class="tile" href="#organisk" style="--c:#b9a8ff"><svg><use href="#i-organisk"/></svg>Alkaner, alkener og karbohydrater</a>
+   <a class="tile" href="#bigbang" style="--c:#ffe3a3"><svg><use href="#i-bigbang"/></svg>Teorier, modeller og Big Bang</a>
+   <a class="tile" href="#bolger" style="--c:#8fbaff"><svg><use href="#i-bolger"/></svg>Bølger og trådløs kommunikasjon</a>
+   <a class="tile" href="#em" style="--c:#8fbaff"><svg><use href="#i-em"/></svg>Elektromagnetisk stråling</a>
+   <a class="tile" href="#straling" style="--c:#ffc2b3"><svg><use href="#i-radio"/></svg>Stråling og helse</a>
+   <a class="tile" href="#dna" style="--c:#ff9aa8"><svg><use href="#i-dna"/></svg>DNA og arv</a>
+   <a class="tile" href="#evolusjon" style="--c:#ff9aa8"><svg><use href="#i-dna"/></svg>Fra DNA til protein og evolusjon</a>
+   <a class="tile" href="#miljo" style="--c:#8fd6a8"><svg><use href="#i-miljo"/></svg>Klima, mangfold og miljøgifter</a>
+   <a class="tile" href="#bio" style="--c:#7fd9cc"><svg><use href="#i-bio"/></svg>Bio- og genteknologi</a>
+   <a class="tile" href="#biotek" style="--c:#7fd9cc"><svg><use href="#i-bio"/></svg>Bioteknologi og etikk</a>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Temaer">
+ <a href="#pforsok">Forsøk</a><a href="#organisk">Organisk kjemi</a><a href="#bigbang">Big Bang</a><a href="#bolger">Bølger</a><a href="#em">EM-stråling</a><a href="#radio">Radioaktivitet</a><a href="#straling">Stråling og helse</a><a href="#dna">DNA og arv</a><a href="#evolusjon">DNA og evolusjon</a><a href="#miljo">Miljøgifter</a><a href="#bio">Bio/gen</a><a href="#biotek">Etikk</a>
+</nav>
+
+<main>
+<!-- ORGANISK KJEMI -->
+<section id="organisk" class="band" style="--c:#b9a8ff"><div class="wrap">
+ <div class="head"><svg><use href="#i-organisk"/></svg><h2>Alkaner, alkener og karbohydrater</h2></div>
+ <p class="kort"><b>Organisk kjemi</b> er kjemien til karbon. Karbon har fire valenselektroner og lager alltid <b>fire bindinger</b>. Derfor kan det lage lange kjeder og ringer.</p>
+ <div class="grid2">
+  <div class="box"><h3>Hydrokarbonrekkene</h3>
+   <p><b>Hydrokarboner</b> består bare av karbon (C) og hydrogen (H). De er upolare og løser seg ikke i vann.</p>
+   <table class="stack"><thead><tr><th>Rekke</th><th>Binding</th><th>Formel</th><th>Eksempel</th></tr></thead><tbody>
+    <tr><td><b>Alkaner</b></td><td>Bare enkeltbindinger. <b>Mettet.</b></td><td>CₙH₂ₙ₊₂</td><td>Metan CH₄, propan C₃H₈</td></tr>
+    <tr><td><b>Alkener</b></td><td>Minst én <b>dobbeltbinding</b> C=C. <b>Umettet.</b></td><td>CₙH₂ₙ</td><td>Eten C₂H₄</td></tr>
+    <tr><td><b>Alkyner</b></td><td>Minst én trippelbinding C≡C.</td><td>CₙH₂ₙ₋₂</td><td>Etyn C₂H₂</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px"><b>Navn etter antall C:</b> 1 met-, 2 et-, 3 prop-, 4 but-, 5 pent-, 6 heks-, 7 hept-, 8 okt-. Endelsen sier rekka: -<b>an</b>, -<b>en</b>, -<b>yn</b>.</p>
+   <p><b>Jo lengre kjede, jo høyere kokepunkt.</b> Metan og propan er gass, oktan (bensin) er væske, voks er fast.</p>
+  </div>
+  <div class="box"><h3>Prøv: navngi hydrokarbonet</h3>
+   <div class="row"><label class="f">Antall karbonatomer<input id="hcn" type="number" min="1" max="8" value="3"></label><label class="f">Rekke<select id="hct"><option value="an">Alkan</option><option value="en">Alken</option><option value="yn">Alkyn</option></select></label></div>
+   <div class="out" id="hcout" aria-live="polite"></div>
+   <p class="seq" id="hcstr" style="font-size:17px"></p>
+  </div>
+ </div>
+ <div class="grid2 mt">
+  <div class="box"><h3>Bruk og reaksjoner</h3>
+   <ul><li><b>Forbrenning:</b> hydrokarboner + oksygen → CO₂ + vann + energi. Metan: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Naturgass, bensin og diesel.</li><li><b>Alkener er mer reaktive</b> enn alkaner fordi dobbeltbindingen kan åpnes (addisjon).</li><li><b>Plast:</b> mange eten-molekyler kobles til lange kjeder → <b>polyeten</b> (plastposer).</li><li><b>Påvisning:</b> bromvann (brunt) blir fargeløst med alkener, men ikke med alkaner.</li><li>Eten-gass får frukt til å modne.</li></ul>
+   <p><b>Mettet og umettet fett</b> bruker de samme ordene: umettet fett har dobbeltbindinger i karbonkjeden.</p>
+  </div>
+  <div class="box"><h3>Karbohydrater</h3>
+   <p>Bygd av C, H og O. Laget av planter i <b>fotosyntesen</b>: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂.</p>
+   <dl>
+    <dt>Monosakkarider (ett sukkermolekyl)</dt><dd>Glukose (druesukker), fruktose (fruktsukker), galaktose. Alle C₆H₁₂O₆.</dd>
+    <dt>Disakkarider (to)</dt><dd>Sukrose = glukose + fruktose (vanlig sukker). Laktose = glukose + galaktose (melkesukker). Maltose = glukose + glukose.</dd>
+    <dt>Polysakkarider (mange)</dt><dd><b>Stivelse</b> – energilager i planter. <b>Glykogen</b> – energilager i lever og muskler hos dyr. <b>Cellulose</b> – celleveggen i planter. Vi kan ikke fordøye den – den er fiber.</dd>
+   </dl>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hva er forskjellen på en alkan og en alken?</summary><p>En alkan har bare enkeltbindinger (mettet), CₙH₂ₙ₊₂. En alken har minst én dobbeltbinding (umettet), CₙH₂ₙ.</p></details>
+ <details><summary>Hva heter alkanen med 4 karbonatomer, og hva er formelen?</summary><p>Butan, C₄H₁₀.</p></details>
+ <details><summary>Hvorfor kan vi fordøye stivelse, men ikke cellulose?</summary><p>Begge er lange kjeder av glukose, men bindingene er ulike. Vi har enzymet amylase som bryter stivelse, men ikke enzymer som bryter cellulose.</p></details>
+ <div class="box songs mt" data-t="organisk"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- TEORIER OG BIG BANG -->
+<section id="bigbang" class="band" style="--c:#ffe3a3"><div class="wrap">
+ <div class="head"><svg><use href="#i-bigbang"/></svg><h2>Teorier, modeller og Big Bang</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> drøfte hvordan utvikling av naturvitenskapelige hypoteser, modeller og teorier bidrar til at vi kan forstå og forklare verden · beskrive big bang-teorien om hvordan universet har oppstått og utviklet seg, og gjøre rede for observasjoner som støtter denne teorien · vurdere og lage programmer som modellerer naturfaglige fenomener</p>
+ <p class="kort">Naturvitenskap endrer seg når vi får nye observasjoner. En god teori forklarer mye og kan testes. Big Bang er den beste teorien vi har om hvordan universet begynte.</p>
+ <div class="grid2">
+  <div class="box"><h3>Hvordan kunnskap utvikles</h3>
+   <dl>
+    <dt>Modell</dt><dd>Et forenklet bilde av virkeligheten, for eksempel atommodellen eller en DNA-modell. Alle modeller har styrker og begrensninger.</dd>
+    <dt>Verifisere / falsifisere</dt><dd>Å finne støtte for en hypotese / å vise at den er feil. Én motsigende observasjon kan felle en teori.</dd>
+    <dt>Fagfellevurdering</dt><dd>Andre forskere sjekker arbeidet før det publiseres.</dd>
+    <dt>Måleusikkerhet</dt><dd>Alle målinger har litt usikkerhet. Derfor gjentar vi forsøk.</dd>
+   </dl>
+   <p><b>Eksempel:</b> Atommodellen har endret seg mange ganger: fra en liten kule (Dalton), til «rosinbolle» (Thomson), til kjerne med elektroner rundt (Rutherford og Bohr).</p>
+  </div>
+  <div class="box"><h3>Big Bang</h3>
+   <p>For ca. <b>13,8 milliarder år</b> siden var alt samlet i et svært varmt og tett punkt. Siden har universet utvidet seg og blitt kaldere. Først ble det dannet hydrogen og helium. Tyngre grunnstoffer er laget inne i stjerner – vi er laget av «stjernestøv».</p>
+   <h3>Tre observasjoner som støtter teorien</h3>
+   <ol><li><b>Rødforskyvning og Hubbles lov:</b> galaksene beveger seg bort fra oss. Jo lenger unna, jo raskere. Universet utvider seg.</li><li><b>Kosmisk bakgrunnsstråling:</b> svak mikrobølgestråling fra alle retninger – «ettergløden» fra Big Bang. Oppdaget i 1965.</li><li><b>Fordeling av grunnstoffer:</b> universet består mest av hydrogen og helium, slik teorien forutsier.</li></ol>
+  </div>
+ </div>
+ <div class="box mt"><h3>Programmering: en modell av radioaktivt henfall</h3>
+  <p>Et program kan simulere naturen. Dette er terningforsøket fra fellessiden skrevet i Python. Hver kjerne har 1/6 sjanse for å henfalle i hvert kast.</p>
+<pre><code>import random
+
+kjerner = 100
+kast = 0
+while kjerner > 0:
+    kast += 1
+    kjerner = sum(1 for _ in range(kjerner) if random.randint(1, 6) != 6)
+    print("Kast", kast, ":", kjerner, "kjerner igjen")</code></pre>
+  <p><b>Styrke:</b> billig, raskt og trygt. <b>Begrensning:</b> ekte kjerner har en fast halveringstid, ikke terninger – modellen viser bare mønsteret.</p>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvilke observasjoner støtter Big Bang-teorien?</summary><p>Rødforskyvning (galaksene fjerner seg), kosmisk bakgrunnsstråling og at universet mest består av hydrogen og helium.</p></details>
+ <details><summary>Hva betyr det at en teori kan falsifiseres?</summary><p>At det går an å tenke seg en observasjon som viser at den er feil. Det gjør teorien vitenskapelig.</p></details>
+ <div class="box songs mt" data-t="bigbang"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- BØLGER -->
+<section id="bolger" class="band" style="--c:#8fbaff"><div class="wrap">
+ <div class="head"><svg><use href="#i-bolger"/></svg><h2>Bølger og trådløs kommunikasjon</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> utforske og beskrive noen sentrale bølgefenomener · forklare hovedprinsippene for trådløs kommunikasjon og gi eksempler på hva slik teknologi brukes til</p>
+ <p class="kort">En bølge frakter <b>energi</b>, ikke stoff. Mobil, wifi og radio sender informasjon med elektromagnetiske bølger.</p>
+ <div class="grid2">
+  <div class="box"><h3>Begreper</h3><dl>
+   <dt>Mekaniske bølger</dt><dd>Trenger et stoff å gå gjennom, for eksempel lyd og vannbølger.</dd>
+   <dt>Elektromagnetiske bølger</dt><dd>Trenger ikke stoff og kan gå gjennom vakuum. Lys, radio, mikrobølger.</dd>
+   <dt>Tversbølge / langsbølge</dt><dd>Svinger på tvers av fartsretningen (lys) / langs fartsretningen (lyd).</dd>
+   <dt>Bølgelengde (λ), amplitude, periode, frekvens (f)</dt><dd>Lengden på én bølge · høyden fra midten til toppen · tiden for én svingning · svingninger per sekund (Hz).</dd>
+  </dl>
+  <p class="formel">v = f · λ</p><p>Bølgefart = frekvens × bølgelengde. Lys og radio: 300 000 km/s. Lyd i luft: ca. 340 m/s.</p>
+  </div>
+  <div class="box"><h3>Bølgefenomener</h3>
+   <ul><li><b>Refleksjon:</b> bølgen kastes tilbake (speil, ekko). Innfallsvinkel = refleksjonsvinkel.</li><li><b>Brytning:</b> bølgen endrer retning når farten endres (sugerør i vann ser knekt ut).</li><li><b>Bøyning:</b> bølgen bøyer rundt hindringer (du hører lyd rundt et hjørne).</li><li><b>Interferens:</b> bølger møtes og forsterker eller svekker hverandre.</li><li><b>Absorpsjon:</b> energien tas opp av stoffet (vegger demper wifi).</li><li><b>Resonans:</b> noe svinger kraftig når det får energi med sin egen frekvens.</li><li><b>Demping:</b> svingningen blir svakere fordi energi går tapt.</li></ul>
+  </div>
+ </div>
+ <div class="grid2 mt">
+  <div class="box"><h3>Regn ut bølgelengden</h3>
+   <div class="row">
+    <label class="f">Eksempel<select id="wpre"><option value="100e6|c">FM-radio 100 MHz</option><option value="2.4e9|c" selected>Wifi 2,4 GHz</option><option value="3.6e9|c">5G 3,6 GHz</option><option value="1.575e9|c">GPS 1,575 GHz</option><option value="440|s">Lyd: tonen A (440 Hz)</option></select></label>
+   </div>
+   <div class="row"><label class="f">Frekvens (Hz)<input id="wf" type="number" min="0" step="any" value="2400000000"></label><label class="f">Bølgetype<select id="wv"><option value="c">EM-bølge (lys, radio)</option><option value="s">Lyd i luft</option></select></label></div>
+   <div class="out" id="wout" aria-live="polite"></div>
+  </div>
+  <div class="box"><h3>Trådløs kommunikasjon – hovedprinsipp</h3>
+   <ol><li>Informasjonen (lyd, bilde, tekst) gjøres om til et <b>digitalt signal</b>: 0 og 1.</li><li>Signalet legges på en radiobølge (<b>modulering</b>).</li><li>En <b>senderantenne</b> sender bølgen ut.</li><li>En <b>mottakerantenne</b> fanger bølgen, og signalet gjøres om igjen.</li></ol>
+   <p><b>Eksempler:</b> mobilnett, wifi, Bluetooth, GPS (satellitter), radio og TV, kontaktløs betaling (NFC).</p>
+   <p>Høy frekvens kan bære <b>mer data</b>, men når <b>kortere</b> og stoppes lettere av vegger.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor hører du lyd rundt et hjørne, men ser ikke lyset?</summary><p>Lyd har lang bølgelengde og bøyer lett rundt hindringer. Lys har svært kort bølgelengde og bøyer nesten ikke.</p></details>
+ <details><summary>Forklar hvordan en melding sendes fra én mobil til en annen.</summary><p>Mobilen gjør meldingen om til 0 og 1, legger det på en radiobølge og sender den til en mast. Nettet sender den videre til mottakerens mast, som sender den til mottakerens mobil. Den gjør signalet om igjen.</p></details>
+ <div class="box songs mt" data-t="bolger"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- EM -->
+<section id="em" class="band" style="--c:#8fbaff"><div class="wrap">
+ <div class="head"><svg><use href="#i-em"/></svg><h2>Elektromagnetisk stråling</h2></div>
+ <p class="kort">Lys, radiobølger og røntgen er samme slags stråling – bare med ulik bølgelengde. Alle går med lysets fart: 300 000 km per sekund. <b>Kort bølgelengde = mer energi.</b></p>
+ <div class="box"><h3>Trykk på en del av spekteret</h3>
+  <div class="spec" id="spec" role="group" aria-label="Det elektromagnetiske spekteret"></div>
+  <div class="axis"><span>← Lang bølgelengde, lite energi</span><span>Kort bølgelengde, mye energi →</span></div>
+  <div class="info" id="specinfo" aria-live="polite"></div>
+ </div>
+ <div class="grid2" style="margin-top:20px">
+  <div class="box"><h3>Viktige ord</h3><dl>
+   <dt>Bølgelengde</dt><dd>Avstanden fra en bølgetopp til den neste.</dd>
+   <dt>Frekvens</dt><dd>Hvor mange bølger som passerer per sekund. Måles i hertz (Hz).</dd>
+   <dt>Ioniserende</dt><dd>UV (den kraftigste), røntgen og gamma. Kan skade DNA.</dd>
+   <dt>Ikke-ioniserende</dt><dd>Radio, mikrobølger, infrarødt og synlig lys. Kan varme, men skader ikke DNA direkte.</dd>
+  </dl></div>
+  <div class="box yrke"><h3>Dette bør du kunne</h3>
+   <p>Kunne sammenheng: kort bølgelengde → høy frekvens → mer energi.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor er UV-stråling farligere enn synlig lys?</summary><p>UV har kortere bølgelengde og mer energi. Den kan skade DNA i hudcellene og gi hudkreft.</p></details>
+ <details><summary>Hva har elektromagnetisk stråling med klima å gjøre?</summary><p>Sola sender lys inn. Jorda sender varme ut som infrarød stråling. Drivhusgasser holder på noe av den infrarøde strålingen.</p></details>
+ <div class="box songs" data-t="em" style="margin-top:20px"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- RADIOAKTIVITET -->
+<section id="radio" class="band" style="--c:#ffd84a"><div class="wrap">
+ <div class="head"><svg><use href="#i-radio"/></svg><h2>Radioaktivitet</h2></div>
+ <p class="kort">Noen atomkjerner er ustabile. De sender ut stråling for å bli mer stabile. Det kalles <b>radioaktivt henfall</b>. Strålingen kan skade celler og DNA.</p>
+ <div class="grid2">
+  <div class="box"><h3>Tre typer stråling</h3>
+   <table class="stack"><thead><tr><th>Type</th><th>Hva er det?</th><th>Stoppes av</th></tr></thead><tbody>
+    <tr><td><b>Alfa (α)</b></td><td>2 protoner + 2 nøytroner (heliumkjerne)</td><td>Papir eller hud</td></tr>
+    <tr><td><b>Beta (β)</b></td><td>Et elektron som skytes ut fra kjernen</td><td>Noen mm aluminium</td></tr>
+    <tr><td><b>Gamma (γ)</b></td><td>Elektromagnetisk stråling med mye energi</td><td>Bly eller tykk betong (svekkes)</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px">Alfa er farligst <i>inne</i> i kroppen, for eksempel radon som vi puster inn.</p>
+  </div>
+  <div class="box"><h3>Halveringstid</h3>
+   <p>Halveringstid er tiden det tar før <b>halvparten</b> av de radioaktive kjernene har henfalt.</p>
+   <ul><li>Radon-222: ca. 3,8 dager</li><li>Jod-131: ca. 8 dager</li><li>Karbon-14: ca. 5700 år (brukes til å datere gamle ting)</li></ul>
+   <p>Etter 1 halveringstid er ½ igjen, etter 2 er ¼ igjen, etter 3 er ⅛ igjen.</p>
+  </div>
+ </div>
+ <div class="box" style="margin-top:20px"><h3>Forsøk: terninger som atomkjerner</h3>
+  <p>Hver terning er en atomkjerne. Kast alle. De som viser <b>6</b> har «henfalt» og tas bort. Kast resten igjen. Se hvordan antallet blir halvert omtrent hvert 4. kast.</p>
+  <div class="row"><button class="pri" id="kast">Kast terningene</button><button id="nullstill">Start på nytt</button><span id="dstat" aria-live="polite"></span></div>
+  <div class="bars" id="bars" aria-label="Antall terninger igjen etter hvert kast"></div>
+  <div class="axis"><span>Start</span><span>Antall kast →</span></div>
+  <p>Med ekte utstyr: mål først <b>bakgrunnsstrålingen</b> med en Geiger-Müller-teller. Hold så en kilde foran telleren og sett papir, aluminium og bly imellom. Det som stopper strålingen, viser hvilken type det er.</p>
+ </div>
+ <div class="grid2" style="margin-top:20px">
+  <div class="box"><h3>Viktige ord</h3><dl>
+   <dt>Atomkjerne</dt><dd>Midten av atomet, med protoner og nøytroner.</dd>
+   <dt>Isotop</dt><dd>Samme grunnstoff, men ulikt antall nøytroner.</dd>
+   <dt>Ioniserende stråling</dt><dd>Stråling med nok energi til å rive løs elektroner. Kan skade DNA.</dd>
+   <dt>Bakgrunnsstråling</dt><dd>Stråling som alltid er rundt oss: fra bakken, verdensrommet, maten og radon.</dd>
+   <dt>Radon</dt><dd>Radioaktiv gass fra berggrunnen. Den største kilden til stråling for folk i Norge.</dd>
+  </dl></div>
+  <div class="box"><h3>Bruk og vern</h3>
+   <ul><li><b>Medisin:</b> røntgen, strålebehandling mot kreft</li><li><b>Datering:</b> karbon-14 viser alderen på gamle bein og tre</li><li><b>Energi:</b> kjernekraftverk</li></ul>
+   <p><b>Strålevern – tre regler:</b> kort <b>tid</b>, stor <b>avstand</b>, god <b>skjerming</b>.</p>
+  </div>
+ </div>
+ <div class="box yrke" style="margin-top:20px"><h3>Dette bør du kunne</h3>
+  <p>Kunne regne med halveringstid og forklare forskjellen på alfa, beta og gamma.</p>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor tar vi bort terningene som viser 6?</summary><p>De er kjerner som har henfalt. Det er tilfeldig hvilken som henfaller, men antallet faller jevnt – som ekte radioaktive stoffer.</p></details>
+ <details><summary>Du har 80 g av et stoff med halveringstid 8 dager. Hvor mye er igjen etter 24 dager?</summary><p>24 dager = 3 halveringstider. 80 → 40 → 20 → 10 g.</p></details>
+ <details><summary>Hvorfor måler vi bakgrunnsstråling først?</summary><p>Fordi telleren alltid tikker litt. Vi trekker bakgrunnen fra for å se hva kilden gir.</p></details>
+ <div class="box songs" data-t="radio" style="margin-top:20px"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- STRÅLING OG HELSE -->
+<section id="straling" class="band" style="--c:#ffc2b3"><div class="wrap">
+ <div class="head"><svg><use href="#i-radio"/></svg><h2>Stråling og helse</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> utforske og beskrive elektromagnetisk og ioniserende stråling, og vurdere informasjon om stråling og helseeffekter av ulike strålingstyper</p>
+ <p class="kort">Grunnlaget står over (<a href="#radio">radioaktivitet</a> og <a href="#em">EM-spekteret</a>). Her går vi dypere: dose, medisin og hvordan du vurderer påstander om stråling.</p>
+ <div class="grid2">
+  <div class="box"><h3>Stråledose</h3>
+   <p>Stråledose måles i <b>sievert (Sv)</b>, ofte millisievert (mSv). Den sier noe om hvor mye skade strålingen kan gjøre i kroppen.</p>
+   <ul><li>Dosen avhenger av strålingstype, energi, tid og hvilke organer som blir truffet.</li><li><b>Radon</b> i inneluft er den største kilden til stråledose i Norge.</li><li>Høye doser gir akutt strålesyke. Lave doser over tid gir litt høyere risiko for kreft.</li></ul>
+   <h3>Stråling i medisin</h3>
+   <ul><li><b>Røntgen og CT:</b> røntgenstråling viser bein og organer. CT gir 3D-bilder, men høyere dose.</li><li><b>Scintigrafi og PET:</b> pasienten får et radioaktivt sporstoff. Et kamera ser hvor stoffet samler seg, for eksempel i en svulst.</li><li><b>Strålebehandling:</b> gamma- eller røntgenstråling dreper kreftceller.</li></ul>
+  </div>
+  <div class="box"><h3>Vurdere informasjon om stråling</h3>
+   <p>Mange påstander på nett handler om mobil, 5G og wifi. Spør:</p>
+   <ol><li>Hvem står bak? Forsker, myndighet eller noen som selger noe?</li><li>Er det <b>ioniserende</b> stråling? Mobil og wifi er ikke-ioniserende og kan ikke bryte DNA direkte.</li><li>Hva sier <b>DSA</b> (Direktoratet for strålevern og atomsikkerhet) og forskningen samlet?</li><li>Er det én studie, eller mange som peker samme vei?</li></ol>
+   <p><b>UV</b> er det mest vanlige eksemplet på farlig stråling i hverdagen: solbrenthet og hudkreft.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor er røntgen farligere enn wifi?</summary><p>Røntgen er ioniserende og har nok energi til å skade DNA. Wifi er ikke-ioniserende og kan bare gi svak oppvarming.</p></details>
+ <details><summary>Hvordan virker en PET-undersøkelse?</summary><p>Pasienten får et radioaktivt sporstoff som samler seg der cellene er aktive, for eksempel i kreftsvulster. Et kamera måler strålingen og lager bilder.</p></details>
+ <div class="box songs mt" data-t="straling"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- DNA -->
+<section id="dna" class="band" style="--c:#ff9aa8"><div class="wrap">
+ <div class="head"><svg><use href="#i-dna"/></svg><h2>DNA og arv</h2></div>
+ <p class="kort">DNA er oppskriften på kroppen din. Den ligger i kjernen i nesten alle celler. Halvparten har du fått fra mor og halvparten fra far.</p>
+ <div class="grid2">
+  <div class="box"><h3>Fra celle til gen</h3>
+   <ol><li><b>Celle</b> – har en cellekjerne</li><li><b>Kromosomer</b> – 46 stykker (23 par) i kjernen</li><li><b>DNA</b> – lang dobbel spiral i kromosomene</li><li><b>Gen</b> – en bit av DNA, oppskrift på ett protein</li><li><b>Baser</b> – A, T, C og G. A går med T, C går med G.</li></ol>
+   <h3>To slags celledeling</h3>
+   <p><b>Mitose:</b> vanlige celler deler seg. Gir 2 like celler med 46 kromosomer. Brukes til vekst og å reparere sår.</p>
+   <p><b>Meiose:</b> lager kjønnsceller (egg og sæd) med 23 kromosomer. Gir variasjon – derfor er søsken ulike.</p>
+  </div>
+  <div class="box"><h3>Prøv: krysningsskjema</h3>
+   <p style="font-size:15px">B = brune øyne (dominant), b = blå øyne (recessiv). Forenklet eksempel.</p>
+   <div class="row"><label>Mor <select id="pm"><option>BB</option><option selected>Bb</option><option>bb</option></select></label><label>Far <select id="pf"><option>BB</option><option selected>Bb</option><option>bb</option></select></label></div>
+   <div class="punnett" id="pun"></div>
+   <p id="pres" style="margin-top:12px;font-weight:600" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="grid2" style="margin-top:20px">
+  <div class="box"><h3>Viktige ord</h3><dl>
+   <dt>Allel</dt><dd>En variant av et gen, for eksempel B eller b.</dd>
+   <dt>Dominant / recessiv</dt><dd>Dominant (stor bokstav) vinner. Recessiv (liten) synes bare når du har to av den: bb.</dd>
+   <dt>Genotype / fenotype</dt><dd>Genotype er genene (Bb). Fenotype er det vi ser (brune øyne).</dd>
+   <dt>Homozygot / heterozygot</dt><dd>To like alleler (BB, bb) / to ulike (Bb).</dd>
+   <dt>Mutasjon</dt><dd>En endring i DNA. Kan komme av stråling, UV-lys eller kjemikalier. Kan gi sykdom, for eksempel kreft.</dd>
+  </dl></div>
+  <div class="box"><h3>Gener og miljø</h3><p>Hvem du er, kommer av både gener og miljø. Høyde avhenger av gener, men også av mat. Kjønn bestemmes av kromosomene: XX = jente, XY = gutt.</p>
+  <h3>Dette bør du kunne</h3>
+  <p>Kunne tegne krysningsskjema og forklare mitose og meiose.</p></div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>To foreldre med brune øyne får et barn med blå øyne. Hvordan kan det skje?</summary><p>Begge er Bb. Begge kan gi b videre. Barnet blir bb og får blå øyne. Sjansen er 25 %.</p></details>
+ <details><summary>Hva er forskjellen på mitose og meiose?</summary><p>Mitose gir 2 like celler med 46 kromosomer. Meiose gir kjønnsceller med 23 kromosomer og variasjon.</p></details>
+ <div class="box songs" data-t="dna" style="margin-top:20px"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- DNA OG EVOLUSJON -->
+<section id="evolusjon" class="band" style="--c:#ff9aa8"><div class="wrap">
+ <div class="head"><svg><use href="#i-dna"/></svg><h2>DNA, arv og evolusjon</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> beskrive DNA og hvordan egenskaper arves, og gjøre rede for hvordan arv er en forutsetning for evolusjon</p>
+ <p class="kort">Grunnlaget (gen, kromosom, dominant og recessiv) står <a href="#dna">over</a>. Her: hvordan DNA blir til protein, og hvorfor arv gjør evolusjon mulig.</p>
+ <div class="grid2">
+  <div class="box"><h3>Fra DNA til protein</h3>
+   <ol><li><b>Transkripsjon</b> (i cellekjernen): genet kopieres til <b>mRNA</b>. I RNA brukes U i stedet for T.</li><li><b>Translasjon</b> (i ribosomet): mRNA leses tre og tre baser om gangen. Hvert slikt <b>kodon</b> gir én aminosyre.</li><li>Aminosyrene kobles i en kjede og blir et <b>protein</b>, for eksempel et enzym eller hår (keratin).</li></ol>
+   <p><b>DNA-replikasjon:</b> før celledeling kopieres hele DNA-et. Spiralen åpnes og hver tråd brukes som mal.</p>
+   <dl><dt>Genom</dt><dd>Alt arvestoffet til en organisme.</dd><dt>Mutasjon</dt><dd>En endring i DNA. Kan være skadelig, nøytral eller av og til nyttig. Mutasjoner gir ny variasjon.</dd></dl>
+  </div>
+  <div class="box"><h3>Prøv: transkripsjon</h3>
+   <label class="f">Skriv en DNA-tråd (A, T, C, G)<input id="dnain" value="TACGGATTCACT" autocomplete="off" spellcheck="false"></label>
+   <p style="margin:12px 0 4px">mRNA (A→U, T→A, C→G, G→C):</p>
+   <p class="seq" id="mrna" aria-live="polite"></p>
+   <p id="kodon" style="font-size:15px;color:var(--mut)"></p>
+  </div>
+ </div>
+ <div class="box mt"><h3>Evolusjon ved naturlig utvalg (Darwin)</h3>
+  <ol><li><b>Variasjon:</b> individer i en art er litt forskjellige (mutasjoner, og meiose og befruktning blander genene).</li><li><b>Arv:</b> egenskapene går videre til avkommet gjennom DNA.</li><li><b>Overproduksjon:</b> det blir født flere enn det kan overleve.</li><li><b>Utvalg:</b> de som passer best til miljøet, overlever og får flest unger.</li><li>Over mange generasjoner endres arten – den <b>tilpasser seg</b>.</li></ol>
+  <p><b>Derfor er arv en forutsetning for evolusjon:</b> uten arv ville nyttige egenskaper forsvinne med individet og aldri bli vanligere i bestanden. <b>Kjønnet formering</b> gir mer variasjon enn <b>ukjønnet</b> (kloner), og gjør arten bedre rustet når miljøet endres.</p>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hva er forskjellen på transkripsjon og translasjon?</summary><p>Transkripsjon: DNA kopieres til mRNA i kjernen. Translasjon: mRNA oversettes til protein i ribosomet.</p></details>
+ <details><summary>Hvorfor er arv en forutsetning for evolusjon?</summary><p>Naturlig utvalg virker bare hvis egenskaper føres videre til neste generasjon. Det skjer gjennom DNA.</p></details>
+ <div class="box songs mt" data-t="evolusjon"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- KLIMA OG MILJØGIFTER -->
+<section id="miljo" class="band" style="--c:#8fd6a8"><div class="wrap">
+ <div class="head"><svg><use href="#i-miljo"/></svg><h2>Klima, biologisk mangfold og miljøgifter</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> gjøre rede for hvordan klimaendringer påvirker evolusjon, utbredelse av arter og biologisk mangfold · gjøre rede for hvordan noen miljøgifter kan akkumuleres i næringskjeder, og vurdere tiltak for å ta vare på helse og miljø</p>
+ <p class="kort">Drivhuseffekten og bærekraft står på <a href="index.html#klima">fellessiden</a>. Her: hva klimaendringene gjør med livet på jorda, og hvordan gift hoper seg opp i næringskjeder.</p>
+ <div class="grid2">
+  <div class="box"><h3>Klimaendringer og arter</h3>
+   <ul><li><b>Utbredelse:</b> arter flytter nordover og høyere opp i fjellet når det blir varmere.</li><li><b>Tidspunkt:</b> våren kommer tidligere. Fugler kan komme når maten allerede er borte.</li><li><b>Evolusjon:</b> arter med stor variasjon og kort generasjonstid kan tilpasse seg. Andre klarer det ikke og kan dø ut.</li><li><b>Fremmede arter</b> kan spre seg og fortrenge de som er her.</li></ul>
+   <dl><dt>Biologisk mangfold</dt><dd>Variasjonen av liv: genetisk mangfold, artsmangfold og mangfold av økosystemer.</dd><dt>Bæreevne</dt><dd>Hvor stor en bestand et område kan ha over tid.</dd><dt>Føre-var-prinsippet</dt><dd>Når vi er usikre på om noe er skadelig, skal vi være forsiktige.</dd></dl>
+  </div>
+  <div class="box"><h3>Miljøgifter i næringskjeden</h3>
+   <p>Noen miljøgifter (PCB, kvikksølv, DDT, PFAS) er <b>tungt nedbrytbare</b> og <b>fettløselige</b>. De lagres i fettet og skilles ikke ut.</p>
+   <table class="stack"><thead><tr><th>Ledd</th><th>Mengde gift</th></tr></thead><tbody>
+    <tr><td>Plankton</td><td>Litt</td></tr><tr><td>Småfisk</td><td>Mer (spiser mye plankton)</td></tr><tr><td>Torsk / sel</td><td>Mye mer</td></tr><tr><td>Isbjørn / spekkhogger</td><td>Mest</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px">Giften samles i hvert ledd og blir mer konsentrert oppover. Det kalles <b>bioakkumulering</b>. Toppredatorer kan få skadet immunforsvar og forplantning.</p>
+   <p><b>Tiltak:</b> forby stoffene (Stockholmkonvensjonen), levere farlig avfall riktig, kostråd (gravide bør ikke spise stor rovfisk), og føre-var-prinsippet.</p>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvorfor har isbjørnen mer miljøgift i kroppen enn fisken den spiser?</summary><p>Isbjørnen spiser mye fisk og sel gjennom livet. Giften er fettløselig og brytes ikke ned, så den samles opp. Den er øverst i næringskjeden.</p></details>
+ <details><summary>Gi to eksempler på hvordan klimaendringer påvirker arter i Norge.</summary><p>Arter flytter nordover og opp i fjellet. Fjellarter som fjellrev og rype får mindre leveområde. Varmere hav gjør at fisk som makrell trekker lenger nord.</p></details>
+ <div class="box songs mt" data-t="miljo"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- BIO -->
+<section id="bio" class="band" style="--c:#7fd9cc"><div class="wrap">
+ <div class="head"><svg><use href="#i-bio"/></svg><h2>Bioteknologi og genteknologi</h2></div>
+ <p class="kort"><b>Bioteknologi</b> er å bruke levende ting (bakterier, gjær, celler) til å lage noe nyttig. <b>Genteknologi</b> er når vi endrer genene direkte.</p>
+ <div class="grid2">
+  <div class="box"><h3>Gammel og ny bioteknologi</h3>
+   <p><b>Gammel:</b> gjær i brød og øl, bakterier i yoghurt og ost. Folk har gjort dette i tusenvis av år.</p>
+   <p><b>Ny (genteknologi):</b></p>
+   <ul><li><b>Insulin:</b> bakterier får et menneskegen og lager insulin til folk med diabetes.</li><li><b>GMO:</b> genmodifiserte planter, for eksempel mais som tåler insekter.</li><li><b>CRISPR – «gensaksa»:</b> klipper og endrer DNA svært nøyaktig.</li><li><b>Gentesting og DNA-profil:</b> finne sykdomsrisiko, eller finne gjerningspersoner.</li><li><b>Kloning:</b> lage en genetisk kopi. Sauen Dolly (1996).</li></ul>
+  </div>
+  <div class="box"><h3>Etikk – for og mot</h3>
+   <p>På eksamen bør du kunne se <b>begge sider</b> og si din mening.</p>
+   <table class="stack"><thead><tr><th>For</th><th>Mot</th></tr></thead><tbody>
+    <tr><td>Medisin og behandling av sykdom</td><td>Ukjente langtidsvirkninger</td></tr>
+    <tr><td>Mer mat, planter som tåler tørke</td><td>Kan spre seg i naturen</td></tr>
+    <tr><td>Mindre sprøytemidler</td><td>Store firma eier frøene (patent)</td></tr>
+    <tr><td>Kan fjerne arvelige sykdommer</td><td>«Designerbabyer» og diskriminering</td></tr>
+   </tbody></table>
+   <p style="margin-top:12px">I Norge har vi strenge regler: <b>genteknologiloven</b> (GMO) og <b>bioteknologiloven</b> (mennesker).</p>
+  </div>
+ </div>
+ <div class="box yrke" style="margin-top:20px"><h3>Dette bør du kunne</h3>
+  <p>Kunne forklare hvordan et gen settes inn i en bakterie, og drøfte etikk.</p>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hva er forskjellen på bioteknologi og genteknologi?</summary><p>Bioteknologi er å bruke levende organismer til å lage noe. Genteknologi er en del av bioteknologi der vi endrer genene.</p></details>
+ <details><summary>Gi ett argument for og ett mot GMO.</summary><p>For: planter som tåler tørke gir mer mat. Mot: vi vet ikke nok om hva som skjer hvis de sprer seg i naturen.</p></details>
+ <div class="box songs" data-t="bio" style="margin-top:20px"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- BIOTEKNOLOGI -->
+<section id="biotek" class="band" style="--c:#7fd9cc"><div class="wrap">
+ <div class="head"><svg><use href="#i-bio"/></svg><h2>Bioteknologi og etikk</h2></div>
+ <p class="goal"><b>Kompetansemål:</b> gi eksempler på bruk av bioteknologi og drøfte etiske spørsmål knyttet til bioteknologi</p>
+ <p class="kort">Grunnlaget står <a href="#bio">over</a>. Her er flere metoder du kan bruke som eksempler – og hvordan du drøfter.</p>
+ <div class="grid2">
+  <div class="box"><h3>Metoder</h3><dl>
+   <dt>DNA-analyse</dt><dd>DNA-profil (identifisere personer, farskap), gentester for sykdom, fosterdiagnostikk (NIPT, fostervannsprøve).</dd>
+   <dt>PCR</dt><dd>En maskin som lager millioner av kopier av en bit DNA, så den kan analyseres.</dd>
+   <dt>Genspleising</dt><dd>Et gen klippes ut og settes inn i en annen organisme, for eksempel med et <b>plasmid</b> (ring av DNA i bakterier) eller et <b>virus</b> som frakter genet.</dd>
+   <dt>Mikroinjeksjon / genpistol</dt><dd>DNA sprøytes inn i en celle med en tynn nål / skytes inn i planteceller.</dd>
+   <dt>CRISPR</dt><dd>«Gensaks» som klipper DNA på et helt bestemt sted.</dd>
+   <dt>Stamceller</dt><dd>Celler som kan bli til mange celletyper. Brukes i forskning og behandling.</dd>
+  </dl></div>
+  <div class="box"><h3>Assistert befruktning</h3>
+   <ul><li><b>Inseminasjon:</b> sæd føres inn i livmoren.</li><li><b>IVF (prøverør):</b> egg og sæd møtes i et laboratorium, og embryoet settes inn i livmoren.</li><li><b>Eggdonasjon:</b> tillatt i Norge.</li><li><b>Surrogati:</b> ikke tillatt i Norge.</li></ul>
+   <h3>Slik drøfter du</h3>
+   <ol><li>Forklar metoden kort.</li><li>Fordeler: hvem får hjelp?</li><li>Ulemper og risiko: hva vet vi ikke?</li><li>Etiske spørsmål: menneskeverd, sortering, rettferdighet, hvem eier genene?</li><li>Lovverk: <b>bioteknologiloven</b> (mennesker) og <b>genteknologiloven</b> (GMO).</li><li>Din mening – med begrunnelse.</li></ol>
+  </div>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Hvordan kan en bakterie lage menneskelig insulin?</summary><p>Insulingenet klippes ut og settes inn i et plasmid. Plasmidet settes inn i en bakterie. Bakterien deler seg og lager insulin etter oppskriften i genet.</p></details>
+ <details><summary>Drøft: Bør foreldre kunne velge egenskaper til barnet med CRISPR?</summary><p>For: kan fjerne alvorlige arvelige sykdommer. Mot: endringene går videre til neste generasjoner, risiko for feil, «designerbabyer» og at mennesker med sykdom blir mindre verdsatt. I Norge er det ikke lov å endre arvestoffet i befruktede egg som skal bli barn.</p></details>
+ <div class="box songs mt" data-t="biotek"><h3>Sanger</h3></div>
+</div></section>
+
+<!-- FORSØK -->
+<section id="pforsok" class="band" style="--c:#c9d2e0"><div class="wrap">
+ <div class="head"><svg><use href="#i-forsok"/></svg><h2>Forsøkene på påbygg</h2></div>
+ <p class="kort"><b>Fokuser på stivelse og radioaktivitet.</b> Isolering av DNA er nummer tre. For hvert forsøk: <b>hva</b> dere gjorde, <b>resultat</b>, <b>forklaring</b> og <b>feilkilder</b>.</p>
+ <div class="grid2">
+  <div class="box"><h3>1. Påvisning av stivelse</h3>
+   <p>Hele forsøket – utstyr, steg, resultat og feilkilder – står på <a href="index.html#stivelse">fellessiden</a>.</p>
+   <p><b>Påbygg-nivå:</b> Stivelse er et <b>polysakkarid</b> – lange kjeder av glukose. Amylose-kjeden er snurret som en spiral, og jod legger seg inne i spiralen. Da blir fargen blåsvart. Koble til <a href="#organisk">karbohydratene</a> og til fotosyntesen.</p>
+  </div>
+  <div class="box"><h3>2. Radioaktivitet med Geigerteller</h3>
+   <ol><li>Mål <b>bakgrunnsstrålingen</b> (tellinger per minutt).</li><li>Mål kilden på ulike <b>avstander</b> – strålingen avtar raskt med avstand.</li><li>Sett papir, aluminium og bly mellom – se hva som <b>skjermer</b>. Det viser om det er alfa, beta eller gamma.</li></ol>
+   <p>Trekk alltid bakgrunnen fra. <b>Strålevern:</b> tid, avstand, skjerming. <b>Feilkilder:</b> tilfeldig variasjon (mål lenge), avstand målt unøyaktig.</p>
+   <p>Uten Geigerteller: <a href="#radio">terningforsøket</a> viser halveringstid.</p>
+  </div>
+  <div class="box"><h3>3. Isolering av DNA</h3>
+   <p><b>Utstyr:</b> kiwi, banan eller løk, oppvaskmiddel, salt, vann, kaffefilter, iskald rødsprit eller etanol, reagensrør.</p>
+   <ol><li>Mos frukten.</li><li>Rør inn litt vann, salt og oppvaskmiddel. Vent ca. 10 minutter.</li><li>Filtrer væsken over i et reagensrør.</li><li>Hell <b>iskald sprit</b> forsiktig langs veggen så den legger seg øverst.</li><li>Hvite, slimete tråder samler seg mellom lagene – det er DNA!</li></ol>
+   <p><b>Forklaring:</b> oppvaskmiddelet løser opp fettet i cellemembranen og kjernemembranen. Saltet får DNA-trådene til å klumpe seg. DNA løser seg ikke i kald sprit og felles ut.</p>
+   <p><b>Feilkilder:</b> for lite mosing, sprit som ikke er kald nok, rister for mye. Trådene er millioner av DNA-molekyler sammen – ett molekyl er altfor lite til å se.</p>
+  </div>
+ </div>
+ <div class="box songs mt" data-t="pforsok"><h3>Sanger</h3></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap"><p>Se også: <a href="index.html">Felles</a> · <a href="yrkesfag.html">Yrkesfag</a></p><p>Lykke til på eksamen!</p></div></footer>
+
+<script src="sanger.js"></script>
+<script>
+{
+/* Krysningsskjema */
+const pm = document.getElementById('pm'), pf = document.getElementById('pf');
+const pun = document.getElementById('pun'), pres = document.getElementById('pres');
+const drawP = () => {
+  const m = pm.value.split(''), f = pf.value.split('');
+  let html = '<div class="h"></div>' + f.map(a => `<div class="h">Far: ${a}</div>`).join('');
+  let brown = 0;
+  for (const a of m) {
+    html += `<div class="h">Mor: ${a}</div>`;
+    for (const b of f) {
+      const g = [a, b].sort().join('');
+      const br = g.includes('B'); if (br) brown++;
+      html += `<div class="${br ? 'br' : 'bl'}">${g}</div>`;
+    }
+  }
+  pun.innerHTML = html;
+  pres.textContent = `${brown * 25} % brune øyne, ${(4 - brown) * 25} % blå øyne`;
+};
+pm.addEventListener('change', drawP); pf.addEventListener('change', drawP); drawP();
+
+/* Terningforsøk */
+const bars = document.getElementById('bars'), dstat = document.getElementById('dstat');
+let hist = [100];
+const drawD = () => {
+  bars.innerHTML = hist.map(n => `<div style="height:${n}%"><span>${n}</span></div>`).join('');
+  const n = hist[hist.length - 1];
+  dstat.textContent = hist.length === 1 ? '100 terninger klare' : `Kast ${hist.length - 1}: ${n} igjen`;
+};
+document.getElementById('kast').addEventListener('click', () => {
+  const n = hist[hist.length - 1];
+  if (n === 0 || hist.length > 20) return;
+  let left = 0; for (let i = 0; i < n; i++) if (Math.random() * 6 >= 1) left++;
+  hist.push(left); drawD();
+});
+document.getElementById('nullstill').addEventListener('click', () => { hist = [100]; drawD(); });
+drawD();
+
+/* Spekter */
+const SPEC = [
+  ['Radio', '#ffb3b3', 'Radiobølger', 'Lengst bølgelengde (fra centimeter til mange kilometer). Brukes til radio, TV, mobil og wifi. Ikke-ioniserende.'],
+  ['Mikro', '#ffcc99', 'Mikrobølger', 'Mikrobølgeovn, mobilnett, radar. Får vannmolekyler til å svinge, så maten blir varm. Ikke-ioniserende.'],
+  ['IR', '#ffe680', 'Infrarødt (IR)', 'Varmestråling. Varmelamper, fjernkontroll, varmekamera. Jorda sender ut IR – det henger sammen med drivhuseffekten.'],
+  ['Lys', 'linear-gradient(90deg,#ff6b6b,#ffd84a,#7ed957,#5aa9ff,#a77bff)', 'Synlig lys', 'Den lille delen øynene kan se: rødt, oransje, gult, grønt, blått, fiolett. Planter bruker lyset til fotosyntese.'],
+  ['UV', '#c9b3ff', 'Ultrafiolett (UV)', 'Fra sola. Gir D-vitamin, men også solbrenthet og hudkreft. Bruk solkrem. Den kraftigste UV-strålingen er ioniserende.'],
+  ['Røntgen', '#b3c7ff', 'Røntgenstråling', 'Går gjennom hud, men stoppes mer av bein. Brukes på sykehus og i sikkerhetskontroll. Ioniserende.'],
+  ['Gamma', '#9fe0d6', 'Gammastråling', 'Kortest bølgelengde, mest energi. Kommer fra radioaktive kjerner. Brukes i strålebehandling. Ioniserende.']
+];
+const spec = document.getElementById('spec'), info = document.getElementById('specinfo');
+spec.innerHTML = SPEC.map((s, i) => `<button type="button" data-i="${i}" aria-pressed="false" style="background:${s[1]}">${s[0]}</button>`).join('');
+const showS = i => {
+  const s = SPEC[i];
+  for (const b of spec.children) b.setAttribute('aria-pressed', b.dataset.i == i);
+  info.innerHTML = `<h3 style="margin-top:0">${s[2]}</h3><p>${s[3]}</p>`;
+};
+spec.addEventListener('click', e => { const b = e.target.closest('button'); if (b) showS(+b.dataset.i); });
+showS(3);
+
+/* Hydrokarboner */
+const PRE = ['met', 'et', 'prop', 'but', 'pent', 'heks', 'hept', 'okt'];
+const SUB = n => String(n).replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[d]);
+const hcn = document.getElementById('hcn'), hct = document.getElementById('hct'), hcout = document.getElementById('hcout'), hcstr = document.getElementById('hcstr');
+const calcH = () => {
+  const n = Math.min(8, Math.max(1, parseInt(hcn.value) || 1)), t = hct.value;
+  if (t !== 'an' && n < 2) { hcout.textContent = 'Alkener og alkyner trenger minst 2 karbonatomer.'; hcstr.textContent = ''; return; }
+  const h = t === 'an' ? 2 * n + 2 : t === 'en' ? 2 * n : 2 * n - 2;
+  const mid = '–CH₂'.repeat(Math.max(0, n - 3));
+  const s = t === 'an' ? (n === 1 ? 'CH₄' : 'CH₃' + '–CH₂'.repeat(n - 2) + '–CH₃')
+    : t === 'en' ? (n === 2 ? 'CH₂=CH₂' : 'CH₂=CH' + mid + '–CH₃')
+    : (n === 2 ? 'CH≡CH' : 'CH≡C' + mid + '–CH₃');
+  hcout.textContent = `${PRE[n - 1]}${t}: C${n > 1 ? SUB(n) : ''}H${SUB(h)}`;
+  hcstr.textContent = s;
+};
+hcn.addEventListener('input', calcH); hct.addEventListener('change', calcH); calcH();
+
+/* Bølgelengde */
+const wf = document.getElementById('wf'), wv = document.getElementById('wv'), wpre = document.getElementById('wpre'), wout = document.getElementById('wout');
+const fmtLen = m => m >= 1000 ? (m / 1000).toLocaleString('nb-NO', {maximumFractionDigits: 2}) + ' km'
+  : m >= 1 ? m.toLocaleString('nb-NO', {maximumFractionDigits: 2}) + ' m'
+  : m >= 0.01 ? (m * 100).toLocaleString('nb-NO', {maximumFractionDigits: 1}) + ' cm'
+  : (m * 1000).toLocaleString('nb-NO', {maximumFractionDigits: 2}) + ' mm';
+const calcW = () => {
+  const f = parseFloat(wf.value), v = wv.value === 'c' ? 3e8 : 340;
+  if (!(f > 0)) { wout.textContent = 'Skriv inn en frekvens større enn 0.'; return; }
+  wout.innerHTML = '';
+  wout.append('λ = ' + fmtLen(v / f));
+  const s = document.createElement('small');
+  s.textContent = `λ = v / f = ${v === 3e8 ? '300 000 000' : '340'} m/s ÷ ${f.toLocaleString('nb-NO')} Hz`;
+  wout.append(s);
+};
+wpre.addEventListener('change', () => { const [f, v] = wpre.value.split('|'); wf.value = Number(f); wv.value = v; calcW(); });
+wf.addEventListener('input', calcW); wv.addEventListener('change', calcW); calcW();
+
+/* Transkripsjon */
+const dnain = document.getElementById('dnain'), mrna = document.getElementById('mrna'), kodon = document.getElementById('kodon');
+const PAIR = {A: 'U', T: 'A', C: 'G', G: 'C'};
+const calcD = () => {
+  const s = dnain.value.toUpperCase().replace(/[^ATCG]/g, '');
+  const r = [...s].map(b => PAIR[b]).join('');
+  mrna.textContent = r.match(/.{1,3}/g)?.join(' ') || '–';
+  const n = Math.floor(r.length / 3);
+  const cods = r.match(/.{3}/g) || [];
+  const stop = cods.findIndex(c => ['UAA', 'UAG', 'UGA'].includes(c));
+  kodon.textContent = n ? `${n} kodon. Hvert kodon gir én aminosyre, unntatt stoppkodon.`
+    + (r.startsWith('AUG') ? ' AUG er startkodonet.' : '')
+    + (stop >= 0 ? ` ${cods[stop]} er et stoppkodon – her slutter proteinet.` : '') : 'Skriv minst tre baser.';
+};
+dnain.addEventListener('input', calcD); calcD();
+}
+</script>
+</body>
+</html>

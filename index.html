@@ -4,81 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naturfag – eksamensforberedelse</title>
-<meta name="claude:search" content="Studieside for muntlig eksamen i naturfag med seks temaer: påvisning av stivelse, radioaktivitet, DNA og arv, bio- og genteknologi, elektromagnetisk stråling, og klima og bærekraft. Hvert tema har kort forklaring, viktige ord, øvingsspørsmål med svar, kobling til yrkesfag og sanger. Har også små interaktive øvelser: krysningsskjema, terningforsøk for halveringstid og strålingsspekter.">
+<meta name="claude:search" content="Studieside for muntlig eksamen i naturfag. Fellesdelen har atommodellen, påvisning av stivelse, klima og bærekraft, naturvitenskapelig metode og eksamenstips, med en interaktiv atommodell. Egne sider for påbygg og yrkesfag.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: vennlig, enkel og trygg – kort språk for voksne elever før muntlig eksamen
-   IDEA: en fargerik temaoversikt som et kartotek: hvert tema har sin farge og sitt merke
-   PICTURE: seks store temaflis med egentegnede ikoner øverst, så interaktive øvelser i temaene
-   COLOUR and TYPE: dyp blå grunn, hvit flate, én farge per tema; Lexend (lettlest)
-   LAYOUT: mobil først, én kolonne, flis i rutenett, temaer under hverandre med snarveier */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1626);--ink:light-dark(#14213d,#e9eef7);--soft:light-dark(#f2f4f8,#18233a);--line:light-dark(#dde2ea,#2a3854);--mut:light-dark(#4a5670,#a9b5cc);--deep:#14213d;--acc:#ff6b4a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0 0 .5em}
-h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:19px;margin-top:1.4em}
-p{margin:0 0 .9em;max-width:68ch}
-a{color:inherit}
-.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
-.wrap{max-width:1100px;margin:0 auto}
-header.band{background:var(--deep);color:#fff;padding-bottom:clamp(36px,5vw,64px)}
-header p{color:#cdd6ea;font-size:18px}
-.when{display:inline-block;background:var(--acc);color:#fff;font-weight:600;border-radius:999px;padding:4px 14px;font-size:15px;margin-bottom:16px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px;margin-top:28px}
-.tile{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--c);color:#14213d;border-radius:18px;padding:16px;min-height:150px;font-weight:600;font-size:17px;line-height:1.2;transition:transform .15s}
-.tile:hover,.tile:focus-visible{transform:translateY(-3px)}
-.tile svg{width:56px;height:56px}
-.tile small{font-weight:400;font-size:13px;opacity:.8}
-.tile.star{outline:3px solid #fff;outline-offset:-3px}
-nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);white-space:nowrap}
-nav.scroll a{flex:none;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--soft)}
-nav.scroll a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media(max-width:900px){nav.scroll{position:static}}
-.scroll{overflow-x:auto}
-section.band{border-top:8px solid var(--c)}
-.head{display:flex;gap:16px;align-items:center;margin-bottom:12px}
-.head svg{width:64px;height:64px;flex:none;background:var(--c);border-radius:16px;padding:8px}
-.kort{font-size:19px;border-left:5px solid var(--c);padding-left:14px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:10px}
-.box{background:var(--soft);border-radius:14px;padding:16px 18px}
-.box h3{margin-top:0}
-dl{margin:0}dt{font-weight:600}dd{margin:0 0 10px;color:var(--mut)}
-ol,ul{padding-left:1.3em;margin:0 0 1em}li{margin-bottom:4px}
-.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--c);color:#14213d;border-radius:6px;padding:1px 8px;margin-right:6px}
-.yrke p{margin-bottom:8px}
-details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px;background:var(--bg)}
-summary{cursor:pointer;font-weight:600;min-height:28px}
-details p{margin:10px 0 0;color:var(--mut)}
-.songs ul{list-style:none;padding:0;margin:0}
-.songs li a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:var(--bg);text-decoration:none;min-height:44px}
-.songs li a::before{content:"♪";font-size:20px;color:var(--acc)}
-.songs .empty{color:var(--mut);font-size:15px;margin:0}
-button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;cursor:pointer}
-button.pri{background:var(--deep);color:#fff;border-color:var(--deep)}
-:root[data-theme=dark] button.pri{background:#e9eef7;color:#14213d}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) button.pri{background:#e9eef7;color:#14213d}}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
-.punnett{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:340px;text-align:center;font-weight:600}
-.punnett div{padding:12px 4px;border-radius:8px;background:var(--bg)}
-.punnett .h{background:transparent;color:var(--mut)}
-.punnett .br{background:#c58b52;color:#fff}.punnett .bl{background:#6ab0ff;color:#14213d}
-.bars{display:flex;align-items:flex-end;gap:4px;height:180px;border-bottom:2px solid var(--line);padding-top:8px}
-.bars div{flex:1;background:#e0a800;border-radius:4px 4px 0 0;position:relative;min-height:2px}
-.bars span{position:absolute;top:-18px;left:0;right:0;text-align:center;font-size:11px;color:var(--mut)}
-.spec{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;border-radius:12px;overflow:hidden}
-.spec button{border:0;border-radius:0;font-size:12px;padding:8px 2px;color:#14213d;font-weight:600;line-height:1.15;white-space:normal}
-.spec button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}
-.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin:6px 0 12px}
-.info{min-height:110px}
-table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
-footer{background:var(--deep);color:#cdd6ea;font-size:14px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}.spec button{font-size:10px}}
-</style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -89,32 +18,88 @@ footer{background:var(--deep);color:#cdd6ea;font-size:14px}
  <symbol id="i-em" viewBox="0 0 64 64"><path d="M4 32c4-14 8-14 12 0s8 14 12 0 6-14 9 0 5 14 8 0 4-12 6 0 3 10 5 0" fill="none" stroke="#14213d" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="12" r="6" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M32 2v2M42 12h2M20 12h2M39 5l1-1M24 5l1 1" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
  <symbol id="i-klima" viewBox="0 0 64 64"><circle cx="26" cy="34" r="22" fill="#9fd4ff" stroke="#14213d" stroke-width="3"/><path d="M12 22c6 2 8 8 4 12s2 10 8 10M30 14c2 6 10 6 12 12s-4 10 0 14" fill="none" stroke="#2e7d4f" stroke-width="4" stroke-linecap="round"/><rect x="48" y="6" width="10" height="38" rx="5" fill="#fff" stroke="#14213d" stroke-width="3"/><circle cx="53" cy="50" r="8" fill="#ff6b4a" stroke="#14213d" stroke-width="3"/><path d="M53 20v28" stroke="#ff6b4a" stroke-width="4"/></symbol>
  <symbol id="i-forsok" viewBox="0 0 64 64"><path d="M32 6v30" stroke="#14213d" stroke-width="3"/><path d="M20 6h24" stroke="#14213d" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="42" r="8" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M32 6 18 34" stroke="#14213d" stroke-width="2" stroke-dasharray="3 3"/><rect x="34" y="50" width="24" height="10" rx="2" fill="#9fd4ff" stroke="#14213d" stroke-width="2.5"/><path d="M42 50l4-8 4 8z" fill="#fff" stroke="#14213d" stroke-width="2"/></symbol>
+ <symbol id="i-atom" viewBox="0 0 64 64"><circle cx="32" cy="32" r="7" fill="#ff6b4a" stroke="#14213d" stroke-width="2.5"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" fill="none" stroke="#14213d" stroke-width="2.5" transform="rotate(-60 32 32)"/><circle cx="58" cy="32" r="3.5" fill="#14213d"/></symbol>
+ <symbol id="i-metode" viewBox="0 0 64 64"><circle cx="26" cy="26" r="16" fill="#fff" stroke="#14213d" stroke-width="3.5"/><path d="m38 38 18 18" stroke="#14213d" stroke-width="6" stroke-linecap="round"/><path d="M19 26h14M26 19v14" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
  <symbol id="i-tips" viewBox="0 0 64 64"><path d="M12 14a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H30L18 52V40a6 6 0 0 1-6-6z" fill="#fff" stroke="#14213d" stroke-width="3" stroke-linejoin="round"/><path d="M22 20h20M22 28h12" stroke="#14213d" stroke-width="3" stroke-linecap="round"/></symbol>
 </svg>
 
+<nav class="topnav" aria-label="Deler av nettsiden">
+ <a href="index.html" aria-current="page">Felles</a><a href="pabygg.html">Påbygg</a><a href="yrkesfag.html">Yrkesfag</a>
+</nav>
 <header class="band">
  <div class="wrap">
   <span class="when">Muntlig eksamen fredag</span>
   <h1>Naturfag: klar til eksamen</h1>
-  <p>Velg et tema. Hvert tema har en kort forklaring, viktige ord, spørsmål du kan øve på og sanger. Start med de to forsøkene: stivelse og radioaktivitet.</p>
+  <p>Denne siden er <b>felles for alle</b>. Velg i tillegg din egen del. Påbygg og yrkesfag har ulike kompetansemål.</p>
+  <div class="choose">
+   <a href="pabygg.html" style="--c:#ffd84a"><b>Påbygg →</b><span>Alkaner, alkener og karbohydrater, Big Bang, bølger og EM-stråling, radioaktivitet, DNA og evolusjon, miljøgifter, bioteknologi og etikk.</span><em>For deg som tar påbygg til generell studiekompetanse</em></a>
+   <a href="yrkesfag.html" style="--c:#8fd6a8"><b>Yrkesfag →</b><span>Næringsstoffer og kosthold, helse og livsstil, teknologi og bærekraft. Egne deler for restaurant- og matfag og for elektro.</span><em>For deg som tar Vg1 yrkesfag</em></a>
+  </div>
+  <p class="kmlink">Kompetansemål hos Udir: <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv68" target="_blank" rel="noopener">Påbygg</a> · <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv74" target="_blank" rel="noopener">Restaurant- og matfag</a> · <a href="https://www.udir.no/lk20/nat01-04/kompetansemaal-og-vurdering/kv83" target="_blank" rel="noopener">Elektro</a></p>
+  <p class="sub">Felles temaer – start med atommodellen og stivelse:</p>
   <div class="tiles">
+   <a class="tile star" href="#atom" style="--c:#8fbaff"><svg><use href="#i-atom"/></svg>Atommodellen<small>Viktig for alle</small></a>
    <a class="tile star" href="#stivelse" style="--c:#b9a8ff"><svg><use href="#i-stivelse"/></svg>Påvisning av stivelse<small>Forsøk – viktig</small></a>
-   <a class="tile star" href="#radio" style="--c:#ffd84a"><svg><use href="#i-radio"/></svg>Radioaktivitet<small>Forsøk – viktig</small></a>
-   <a class="tile" href="#dna" style="--c:#ff9aa8"><svg><use href="#i-dna"/></svg>DNA og arv</a>
-   <a class="tile" href="#bio" style="--c:#7fd9cc"><svg><use href="#i-bio"/></svg>Bio- og genteknologi</a>
-   <a class="tile" href="#em" style="--c:#8fbaff"><svg><use href="#i-em"/></svg>Elektromagnetisk stråling</a>
    <a class="tile" href="#klima" style="--c:#8fd6a8"><svg><use href="#i-klima"/></svg>Klima og bærekraft</a>
-   <a class="tile" href="#forsok" style="--c:#e3e8f0"><svg><use href="#i-forsok"/></svg>Repetisjon: pendel og is<small>Forsøk dere har gjort</small></a>
+   <a class="tile" href="#metode" style="--c:#ffe3a3"><svg><use href="#i-metode"/></svg>Naturvitenskapelig metode<small>Hypotese, variabler, feilkilder</small></a>
    <a class="tile" href="#tips" style="--c:#ffc2b3"><svg><use href="#i-tips"/></svg>Slik svarer du på eksamen</a>
   </div>
  </div>
 </header>
 
 <nav class="scroll" aria-label="Temaer">
- <a href="#stivelse">Stivelse</a><a href="#radio">Radioaktivitet</a><a href="#dna">DNA og arv</a><a href="#bio">Bio/gen</a><a href="#em">EM-stråling</a><a href="#klima">Klima</a><a href="#forsok">Pendel og is</a><a href="#tips">Eksamenstips</a>
+ <a href="#atom">Atommodellen</a><a href="#stivelse">Stivelse</a><a href="#klima">Klima</a><a href="#metode">Metode</a><a href="#tips">Eksamenstips</a>
 </nav>
 
 <main>
+<!-- ATOMMODELLEN -->
+<section id="atom" class="band" style="--c:#8fbaff"><div class="wrap">
+ <div class="head"><svg><use href="#i-atom"/></svg><h2>Atommodellen</h2></div>
+ <p class="kort">Alt rundt oss er bygd av <b>atomer</b>. Et atom har en liten <b>kjerne</b> med protoner og nøytroner. Rundt kjernen er <b>elektroner</b> i skall.</p>
+ <div class="grid2">
+  <div class="box"><h3>Prøv: bygg et atom</h3>
+   <label class="f">Velg grunnstoff<select id="elsel"></select></label>
+   <div class="fig" style="min-height:280px;margin-top:10px"><svg id="atomsvg" viewBox="0 0 300 300" role="img" aria-label="Bohrs atommodell"></svg></div>
+   <p id="atominfo" aria-live="polite" style="font-weight:600"></p>
+  </div>
+  <div class="box"><h3>Delene i atomet</h3>
+   <table class="stack"><thead><tr><th>Partikkel</th><th>Ladning</th><th>Hvor</th></tr></thead><tbody>
+    <tr><td><b>Proton</b></td><td>Positiv (+)</td><td>I kjernen</td></tr>
+    <tr><td><b>Nøytron</b></td><td>Ingen (0)</td><td>I kjernen</td></tr>
+    <tr><td><b>Elektron</b></td><td>Negativ (–)</td><td>I skall rundt kjernen</td></tr>
+   </tbody></table>
+   <dl style="margin-top:14px">
+    <dt>Atomnummer</dt><dd>Antall protoner. Det bestemmer hvilket grunnstoff det er.</dd>
+    <dt>Nukleontall (massetall)</dt><dd>Protoner + nøytroner.</dd>
+    <dt>Nøytralt atom</dt><dd>Like mange elektroner som protoner.</dd>
+    <dt>Elektronskall</dt><dd>Første skall har plass til 2, andre til 8, tredje til 8 (for de 20 første grunnstoffene).</dd>
+    <dt>Valenselektroner</dt><dd>Elektronene i det ytterste skallet. De bestemmer hvordan atomet reagerer.</dd>
+    <dt>Ion</dt><dd>Et atom som har gitt fra seg eller tatt opp elektroner, og fått ladning. Na⁺ og Cl⁻ i bordsalt.</dd>
+    <dt>Isotop</dt><dd>Samme grunnstoff, men ulikt antall nøytroner. Karbon-12 og karbon-14.</dd>
+   </dl>
+  </div>
+ </div>
+ <div class="grid2 mt">
+  <div class="box"><h3>Periodesystemet</h3>
+   <p>Grunnstoffene står i rekkefølge etter atomnummer.</p>
+   <ul><li><b>Perioder</b> (vannrette rader): antall elektronskall.</li><li><b>Grupper</b> (loddrette kolonner): samme antall valenselektroner, og derfor like egenskaper.</li><li><b>Metaller</b> til venstre gir lett fra seg elektroner. <b>Ikke-metaller</b> til høyre tar gjerne opp elektroner.</li><li><b>Edelgassene</b> helt til høyre har fullt ytterskall og reagerer nesten ikke.</li></ul>
+  </div>
+  <div class="box"><h3>Modellen har endret seg</h3>
+   <ol><li><b>Dalton</b> (ca. 1800): atomet er en liten, hel kule.</li><li><b>Thomson</b> (1897): oppdaget elektronet – «rosinbolle».</li><li><b>Rutherford</b> (1911): gullfolieforsøket viste en liten, tung kjerne.</li><li><b>Bohr</b> (1913): elektronene går i faste skall.</li><li><b>I dag:</b> elektronsky – vi kan bare si hvor elektronet sannsynligvis er.</li></ol>
+   <p>Det er et godt eksempel på at modeller endres når vi får nye observasjoner.</p>
+  </div>
+ </div>
+ <div class="box yrke mt"><h3>Koble til ditt fag</h3>
+  <p><span class="tag">Restaurant og mat</span>Salt (NaCl) består av ioner. Vann er et polart molekyl, derfor løser det salt og sukker.</p>
+  <p><span class="tag">Elektro</span>Strøm er elektroner i bevegelse. Metaller leder strøm fordi ytterelektronene er frie.</p>
+  <p><span class="tag">Påbygg</span>Atommodellen er grunnlaget for kjemi (karbonets fire bindinger) og radioaktivitet (ustabile kjerner).</p>
+ </div>
+ <h3>Øv deg</h3>
+ <details><summary>Et atom har 6 protoner og 8 nøytroner. Hvilket grunnstoff er det, og hva er nukleontallet?</summary><p>Karbon (atomnummer 6). Nukleontallet er 6 + 8 = 14. Det er karbon-14.</p></details>
+ <details><summary>Hvorfor reagerer natrium lett, mens neon nesten ikke reagerer?</summary><p>Natrium har ett valenselektron som det lett gir fra seg. Neon har fullt ytterskall.</p></details>
+ <div class="box songs mt" data-t="atom"><h3>Sanger</h3></div>
+</div></section>
+
 <!-- STIVELSE -->
 <section id="stivelse" class="band" style="--c:#b9a8ff"><div class="wrap">
  <div class="head"><svg><use href="#i-stivelse"/></svg><h2>Påvisning av stivelse</h2></div>
@@ -159,155 +144,6 @@ footer{background:var(--deep);color:#cdd6ea;font-size:14px}
  <div class="box songs" data-t="stivelse" style="margin-top:20px"><h3>Sanger</h3></div>
 </div></section>
 
-<!-- RADIOAKTIVITET -->
-<section id="radio" class="band" style="--c:#ffd84a"><div class="wrap">
- <div class="head"><svg><use href="#i-radio"/></svg><h2>Radioaktivitet</h2></div>
- <p class="kort">Noen atomkjerner er ustabile. De sender ut stråling for å bli mer stabile. Det kalles <b>radioaktivt henfall</b>. Strålingen kan skade celler og DNA.</p>
- <div class="grid2">
-  <div class="box"><h3>Tre typer stråling</h3>
-   <table class="stack"><thead><tr><th>Type</th><th>Hva er det?</th><th>Stoppes av</th></tr></thead><tbody>
-    <tr><td><b>Alfa (α)</b></td><td>2 protoner + 2 nøytroner (heliumkjerne)</td><td>Papir eller hud</td></tr>
-    <tr><td><b>Beta (β)</b></td><td>Et elektron som skytes ut fra kjernen</td><td>Noen mm aluminium</td></tr>
-    <tr><td><b>Gamma (γ)</b></td><td>Elektromagnetisk stråling med mye energi</td><td>Bly eller tykk betong (svekkes)</td></tr>
-   </tbody></table>
-   <p style="margin-top:12px">Alfa er farligst <i>inne</i> i kroppen, for eksempel radon som vi puster inn.</p>
-  </div>
-  <div class="box"><h3>Halveringstid</h3>
-   <p>Halveringstid er tiden det tar før <b>halvparten</b> av de radioaktive kjernene har henfalt.</p>
-   <ul><li>Radon-222: ca. 3,8 dager</li><li>Jod-131: ca. 8 dager</li><li>Karbon-14: ca. 5700 år (brukes til å datere gamle ting)</li></ul>
-   <p>Etter 1 halveringstid er ½ igjen, etter 2 er ¼ igjen, etter 3 er ⅛ igjen.</p>
-  </div>
- </div>
- <div class="box" style="margin-top:20px"><h3>Forsøk: terninger som atomkjerner</h3>
-  <p>Hver terning er en atomkjerne. Kast alle. De som viser <b>6</b> har «henfalt» og tas bort. Kast resten igjen. Se hvordan antallet blir halvert omtrent hvert 4. kast.</p>
-  <div class="row"><button class="pri" id="kast">Kast terningene</button><button id="nullstill">Start på nytt</button><span id="dstat" aria-live="polite"></span></div>
-  <div class="bars" id="bars" aria-label="Antall terninger igjen etter hvert kast"></div>
-  <div class="axis"><span>Start</span><span>Antall kast →</span></div>
-  <p>Med ekte utstyr: mål først <b>bakgrunnsstrålingen</b> med en Geiger-Müller-teller. Hold så en kilde foran telleren og sett papir, aluminium og bly imellom. Det som stopper strålingen, viser hvilken type det er.</p>
- </div>
- <div class="grid2" style="margin-top:20px">
-  <div class="box"><h3>Viktige ord</h3><dl>
-   <dt>Atomkjerne</dt><dd>Midten av atomet, med protoner og nøytroner.</dd>
-   <dt>Isotop</dt><dd>Samme grunnstoff, men ulikt antall nøytroner.</dd>
-   <dt>Ioniserende stråling</dt><dd>Stråling med nok energi til å rive løs elektroner. Kan skade DNA.</dd>
-   <dt>Bakgrunnsstråling</dt><dd>Stråling som alltid er rundt oss: fra bakken, verdensrommet, maten og radon.</dd>
-   <dt>Radon</dt><dd>Radioaktiv gass fra berggrunnen. Den største kilden til stråling for folk i Norge.</dd>
-  </dl></div>
-  <div class="box"><h3>Bruk og vern</h3>
-   <ul><li><b>Medisin:</b> røntgen, strålebehandling mot kreft</li><li><b>Datering:</b> karbon-14 viser alderen på gamle bein og tre</li><li><b>Energi:</b> kjernekraftverk</li></ul>
-   <p><b>Strålevern – tre regler:</b> kort <b>tid</b>, stor <b>avstand</b>, god <b>skjerming</b>.</p>
-  </div>
- </div>
- <div class="box yrke" style="margin-top:20px"><h3>Koble til ditt fag</h3>
-  <p><span class="tag">Restaurant og mat</span>Noe mat blir bestrålt for å drepe bakterier. Maten blir <i>ikke</i> radioaktiv av det. Etter Tsjernobyl ble sau og reinsdyr i Norge kontrollert for radioaktivt cesium.</p>
-  <p><span class="tag">Elektro</span>En Geiger-teller er et elektrisk måleinstrument: strålingen gir små strømstøt som telles. Kjernekraft er en måte å lage strøm på.</p>
-  <p><span class="tag">Påbygg</span>Kunne regne med halveringstid og forklare forskjellen på alfa, beta og gamma.</p>
- </div>
- <h3>Øv deg</h3>
- <details><summary>Hvorfor tar vi bort terningene som viser 6?</summary><p>De er kjerner som har henfalt. Det er tilfeldig hvilken som henfaller, men antallet faller jevnt – som ekte radioaktive stoffer.</p></details>
- <details><summary>Du har 80 g av et stoff med halveringstid 8 dager. Hvor mye er igjen etter 24 dager?</summary><p>24 dager = 3 halveringstider. 80 → 40 → 20 → 10 g.</p></details>
- <details><summary>Hvorfor måler vi bakgrunnsstråling først?</summary><p>Fordi telleren alltid tikker litt. Vi trekker bakgrunnen fra for å se hva kilden gir.</p></details>
- <div class="box songs" data-t="radio" style="margin-top:20px"><h3>Sanger</h3></div>
-</div></section>
-
-<!-- DNA -->
-<section id="dna" class="band" style="--c:#ff9aa8"><div class="wrap">
- <div class="head"><svg><use href="#i-dna"/></svg><h2>DNA og arv</h2></div>
- <p class="kort">DNA er oppskriften på kroppen din. Den ligger i kjernen i nesten alle celler. Halvparten har du fått fra mor og halvparten fra far.</p>
- <div class="grid2">
-  <div class="box"><h3>Fra celle til gen</h3>
-   <ol><li><b>Celle</b> – har en cellekjerne</li><li><b>Kromosomer</b> – 46 stykker (23 par) i kjernen</li><li><b>DNA</b> – lang dobbel spiral i kromosomene</li><li><b>Gen</b> – en bit av DNA, oppskrift på ett protein</li><li><b>Baser</b> – A, T, C og G. A går med T, C går med G.</li></ol>
-   <h3>To slags celledeling</h3>
-   <p><b>Mitose:</b> vanlige celler deler seg. Gir 2 like celler med 46 kromosomer. Brukes til vekst og å reparere sår.</p>
-   <p><b>Meiose:</b> lager kjønnsceller (egg og sæd) med 23 kromosomer. Gir variasjon – derfor er søsken ulike.</p>
-  </div>
-  <div class="box"><h3>Prøv: krysningsskjema</h3>
-   <p style="font-size:15px">B = brune øyne (dominant), b = blå øyne (recessiv). Forenklet eksempel.</p>
-   <div class="row"><label>Mor <select id="pm"><option>BB</option><option selected>Bb</option><option>bb</option></select></label><label>Far <select id="pf"><option>BB</option><option selected>Bb</option><option>bb</option></select></label></div>
-   <div class="punnett" id="pun"></div>
-   <p id="pres" style="margin-top:12px;font-weight:600" aria-live="polite"></p>
-  </div>
- </div>
- <div class="grid2" style="margin-top:20px">
-  <div class="box"><h3>Viktige ord</h3><dl>
-   <dt>Allel</dt><dd>En variant av et gen, for eksempel B eller b.</dd>
-   <dt>Dominant / recessiv</dt><dd>Dominant (stor bokstav) vinner. Recessiv (liten) synes bare når du har to av den: bb.</dd>
-   <dt>Genotype / fenotype</dt><dd>Genotype er genene (Bb). Fenotype er det vi ser (brune øyne).</dd>
-   <dt>Homozygot / heterozygot</dt><dd>To like alleler (BB, bb) / to ulike (Bb).</dd>
-   <dt>Mutasjon</dt><dd>En endring i DNA. Kan komme av stråling, UV-lys eller kjemikalier. Kan gi sykdom, for eksempel kreft.</dd>
-  </dl></div>
-  <div class="box"><h3>Gener og miljø</h3><p>Hvem du er, kommer av både gener og miljø. Høyde avhenger av gener, men også av mat. Kjønn bestemmes av kromosomene: XX = jente, XY = gutt.</p>
-  <h3>Koble til ditt fag</h3>
-  <p><span class="tag">Restaurant og mat</span>Laktoseintoleranse og cøliaki har med gener å gjøre. Det er viktig når du lager mat til gjester.</p>
-  <p><span class="tag">Elektro</span>DNA er som en kode: fire «tegn» (A, T, C, G), slik datamaskiner bruker 0 og 1.</p>
-  <p><span class="tag">Påbygg</span>Kunne tegne krysningsskjema og forklare mitose og meiose.</p></div>
- </div>
- <h3>Øv deg</h3>
- <details><summary>To foreldre med brune øyne får et barn med blå øyne. Hvordan kan det skje?</summary><p>Begge er Bb. Begge kan gi b videre. Barnet blir bb og får blå øyne. Sjansen er 25 %.</p></details>
- <details><summary>Hva er forskjellen på mitose og meiose?</summary><p>Mitose gir 2 like celler med 46 kromosomer. Meiose gir kjønnsceller med 23 kromosomer og variasjon.</p></details>
- <div class="box songs" data-t="dna" style="margin-top:20px"><h3>Sanger</h3></div>
-</div></section>
-
-<!-- BIO -->
-<section id="bio" class="band" style="--c:#7fd9cc"><div class="wrap">
- <div class="head"><svg><use href="#i-bio"/></svg><h2>Bioteknologi og genteknologi</h2></div>
- <p class="kort"><b>Bioteknologi</b> er å bruke levende ting (bakterier, gjær, celler) til å lage noe nyttig. <b>Genteknologi</b> er når vi endrer genene direkte.</p>
- <div class="grid2">
-  <div class="box"><h3>Gammel og ny bioteknologi</h3>
-   <p><b>Gammel:</b> gjær i brød og øl, bakterier i yoghurt og ost. Folk har gjort dette i tusenvis av år.</p>
-   <p><b>Ny (genteknologi):</b></p>
-   <ul><li><b>Insulin:</b> bakterier får et menneskegen og lager insulin til folk med diabetes.</li><li><b>GMO:</b> genmodifiserte planter, for eksempel mais som tåler insekter.</li><li><b>CRISPR – «gensaksa»:</b> klipper og endrer DNA svært nøyaktig.</li><li><b>Gentesting og DNA-profil:</b> finne sykdomsrisiko, eller finne gjerningspersoner.</li><li><b>Kloning:</b> lage en genetisk kopi. Sauen Dolly (1996).</li></ul>
-  </div>
-  <div class="box"><h3>Etikk – for og mot</h3>
-   <p>På eksamen bør du kunne se <b>begge sider</b> og si din mening.</p>
-   <table class="stack"><thead><tr><th>For</th><th>Mot</th></tr></thead><tbody>
-    <tr><td>Medisin og behandling av sykdom</td><td>Ukjente langtidsvirkninger</td></tr>
-    <tr><td>Mer mat, planter som tåler tørke</td><td>Kan spre seg i naturen</td></tr>
-    <tr><td>Mindre sprøytemidler</td><td>Store firma eier frøene (patent)</td></tr>
-    <tr><td>Kan fjerne arvelige sykdommer</td><td>«Designerbabyer» og diskriminering</td></tr>
-   </tbody></table>
-   <p style="margin-top:12px">I Norge har vi strenge regler: <b>genteknologiloven</b> (GMO) og <b>bioteknologiloven</b> (mennesker).</p>
-  </div>
- </div>
- <div class="box yrke" style="margin-top:20px"><h3>Koble til ditt fag</h3>
-  <p><span class="tag">Restaurant og mat</span>Surdeig, gjærbakst, yoghurt, ost, rakfisk og øl er bioteknologi. Mange enzymer i matindustrien lages av genmodifiserte bakterier.</p>
-  <p><span class="tag">Elektro</span>DNA-sekvensering og gentesting trenger avansert elektronikk og datamaskiner.</p>
-  <p><span class="tag">Påbygg</span>Kunne forklare hvordan et gen settes inn i en bakterie, og drøfte etikk.</p>
- </div>
- <h3>Øv deg</h3>
- <details><summary>Hva er forskjellen på bioteknologi og genteknologi?</summary><p>Bioteknologi er å bruke levende organismer til å lage noe. Genteknologi er en del av bioteknologi der vi endrer genene.</p></details>
- <details><summary>Gi ett argument for og ett mot GMO.</summary><p>For: planter som tåler tørke gir mer mat. Mot: vi vet ikke nok om hva som skjer hvis de sprer seg i naturen.</p></details>
- <div class="box songs" data-t="bio" style="margin-top:20px"><h3>Sanger</h3></div>
-</div></section>
-
-<!-- EM -->
-<section id="em" class="band" style="--c:#8fbaff"><div class="wrap">
- <div class="head"><svg><use href="#i-em"/></svg><h2>Elektromagnetisk stråling</h2></div>
- <p class="kort">Lys, radiobølger og røntgen er samme slags stråling – bare med ulik bølgelengde. Alle går med lysets fart: 300 000 km per sekund. <b>Kort bølgelengde = mer energi.</b></p>
- <div class="box"><h3>Trykk på en del av spekteret</h3>
-  <div class="spec" id="spec" role="group" aria-label="Det elektromagnetiske spekteret"></div>
-  <div class="axis"><span>← Lang bølgelengde, lite energi</span><span>Kort bølgelengde, mye energi →</span></div>
-  <div class="info" id="specinfo" aria-live="polite"></div>
- </div>
- <div class="grid2" style="margin-top:20px">
-  <div class="box"><h3>Viktige ord</h3><dl>
-   <dt>Bølgelengde</dt><dd>Avstanden fra en bølgetopp til den neste.</dd>
-   <dt>Frekvens</dt><dd>Hvor mange bølger som passerer per sekund. Måles i hertz (Hz).</dd>
-   <dt>Ioniserende</dt><dd>UV (den kraftigste), røntgen og gamma. Kan skade DNA.</dd>
-   <dt>Ikke-ioniserende</dt><dd>Radio, mikrobølger, infrarødt og synlig lys. Kan varme, men skader ikke DNA direkte.</dd>
-  </dl></div>
-  <div class="box yrke"><h3>Koble til ditt fag</h3>
-   <p><span class="tag">Restaurant og mat</span>Mikrobølgeovnen får vannet i maten til å svinge, så maten blir varm. Varmelamper bruker infrarødt. UV-lys kan drepe bakterier.</p>
-   <p><span class="tag">Elektro</span>Antenner, wifi og mobilnett sender radio- og mikrobølger. Strøm i ledninger lager elektriske og magnetiske felt.</p>
-   <p><span class="tag">Påbygg</span>Kunne sammenheng: kort bølgelengde → høy frekvens → mer energi.</p>
-  </div>
- </div>
- <h3>Øv deg</h3>
- <details><summary>Hvorfor er UV-stråling farligere enn synlig lys?</summary><p>UV har kortere bølgelengde og mer energi. Den kan skade DNA i hudcellene og gi hudkreft.</p></details>
- <details><summary>Hva har elektromagnetisk stråling med klima å gjøre?</summary><p>Sola sender lys inn. Jorda sender varme ut som infrarød stråling. Drivhusgasser holder på noe av den infrarøde strålingen.</p></details>
- <div class="box songs" data-t="em" style="margin-top:20px"><h3>Sanger</h3></div>
-</div></section>
-
 <!-- KLIMA -->
 <section id="klima" class="band" style="--c:#8fd6a8"><div class="wrap">
  <div class="head"><svg><use href="#i-klima"/></svg><h2>Klima og bærekraft</h2></div>
@@ -332,35 +168,36 @@ footer{background:var(--deep);color:#cdd6ea;font-size:14px}
  </div>
  <h3>Øv deg</h3>
  <details><summary>Hva er forskjellen på vær og klima?</summary><p>Vær er her og nå. Klima er gjennomsnittet over mange år.</p></details>
- <details><summary>Hvorfor stiger havet når isen på Grønland smelter, men nesten ikke når havisen smelter?</summary><p>Isen på Grønland ligger på land. Vannet renner ut i havet. Havisen flyter allerede og presser bort like mye vann som den veier. Se forsøket under.</p></details>
+ <details><summary>Hvorfor stiger havet når isen på Grønland smelter, men nesten ikke når havisen smelter?</summary><p>Isen på Grønland ligger på land. Vannet renner ut i havet. Havisen flyter allerede og presser bort like mye vann som den veier.</p></details>
  <div class="box songs" data-t="klima" style="margin-top:20px"><h3>Sanger</h3></div>
 </div></section>
 
-<!-- FORSØK -->
-<section id="forsok" class="band" style="--c:#c9d2e0"><div class="wrap">
- <div class="head"><svg><use href="#i-forsok"/></svg><h2>Repetisjon: forsøk dere har gjort</h2></div>
- <p class="kort">Dere har gjort tre forsøk: stivelse (over), planpendel og is som smelter på land og i vann. Her er de to siste.</p>
+<!-- METODE -->
+<section id="metode" class="band" style="--c:#ffe3a3"><div class="wrap">
+ <div class="head"><svg><use href="#i-metode"/></svg><h2>Naturvitenskapelig metode</h2></div>
+ <p class="kort">Alle forsøk følger samme oppskrift: et spørsmål, en <b>hypotese</b>, et forsøk der vi endrer én ting om gangen, og så et svar. På eksamen må du kunne snakke om <b>feilkilder</b> og om forsøket var rettferdig.</p>
  <div class="grid2">
-  <div class="box"><h3>Planpendel</h3>
-   <p><b>Hva:</b> Et lodd i en snor svinger fram og tilbake. Vi finner ut hva som bestemmer <b>svingetiden</b> (tiden for én hel svingning).</p>
-   <ol><li>Mål tiden for 10 svingninger og del på 10. Det gir mindre feil enn å måle én.</li><li>Endre én ting om gangen: lengden, massen på loddet, eller hvor langt ut du slipper.</li></ol>
-   <p><b>Resultat:</b> Bare <b>lengden på snora</b> endrer svingetiden. Lengre snor = lengre svingetid. Massen betyr ikke noe (for små utslag).</p>
-   <p><b>Formel:</b> T = 2π · √(L / g), der L er lengden og g = 9,81 m/s².</p>
-   <p><b>Energi:</b> Øverst har loddet mest stillingsenergi. Nederst har det mest bevegelsesenergi.</p>
-   <p><b>Feilkilder:</b> reaksjonstid på stoppeklokka, unøyaktig måling av lengden, luftmotstand.</p>
+  <div class="box"><h3>Stegene</h3>
+   <ol><li><b>Problemstilling:</b> hva lurer vi på?</li><li><b>Hypotese:</b> hva tror vi svaret er? Den må kunne testes.</li><li><b>Planlegge:</b> hvilke variabler har vi? Hvordan måler vi?</li><li><b>Gjennomføre</b> forsøket og skrive ned resultatene.</li><li><b>Konklusjon:</b> stemte hypotesen? Hva var feilkildene?</li></ol>
+   <p><b>Eksempel (pendel):</b> Hypotese: «Et tyngre lodd gir lengre svingetid.» Forsøket viste at det var feil. Hypotesen ble <b>forkastet</b>.</p>
   </div>
-  <div class="box"><h3>Is som smelter på land og i vann</h3>
-   <p><b>Hva:</b> To skåler med vann. I den ene ligger isen på en «øy» (land). I den andre flyter isen i vannet. Vi merker vannstanden før isen smelter.</p>
-   <p><b>Resultat:</b></p>
-   <ul><li><b>Is på land:</b> vannstanden <b>stiger</b>. Vannet renner ut i «havet».</li><li><b>Is i vann:</b> vannstanden blir nesten <b>lik</b>. Isen fortrengte allerede like mye vann som den veier.</li></ul>
-   <p><b>I virkeligheten:</b> Grønland og Antarktis er is på land → havet stiger. Havisen i Arktis flyter. Men når den smelter, blir det mindre hvit is som speiler sollyset bort, og havet blir varmere.</p>
-   <p><b>Feilkilder:</b> vann som fordamper, unøyaktig merking, vann som renner over kanten.</p>
-  </div>
+  <div class="box"><h3>Viktige ord</h3><dl>
+   <dt>Hypotese</dt><dd>En antakelse vi kan teste.</dd>
+   <dt>Teori</dt><dd>En forklaring som er testet mange ganger og støttes av mye forskning.</dd>
+   <dt>Uavhengig variabel</dt><dd>Det vi endrer med vilje (lengden på snora).</dd>
+   <dt>Avhengig variabel</dt><dd>Det vi måler (svingetiden).</dd>
+   <dt>Kontrollerte variabler</dt><dd>Det vi holder likt, så forsøket blir rettferdig.</dd>
+   <dt>Feilkilde</dt><dd>Noe som kan gjøre at resultatet blir litt feil.</dd>
+   <dt>Gyldighet</dt><dd>Om forsøket faktisk måler det vi vil finne ut.</dd>
+  </dl></div>
+ </div>
+ <div class="box yrke mt"><h3>Risikovurdering</h3>
+  <p>Før et forsøk: hva kan gå galt, og hvordan unngår vi det? Bruk verneutstyr (briller, hansker). Kast avfall riktig: jod og kjemikalier skal ikke i vasken, men i egen avfallsdunk.</p>
  </div>
  <h3>Øv deg</h3>
- <details><summary>Hvorfor måler vi 10 svingninger i stedet for 1?</summary><p>Reaksjonstiden vår gir feil. Når vi deler på 10, blir feilen 10 ganger mindre.</p></details>
- <details><summary>Hva skjer med svingetiden hvis vi bruker et tyngre lodd?</summary><p>Ingenting. Svingetiden avhenger bare av lengden (og tyngdekraften).</p></details>
- <div class="box songs" data-t="forsok" style="margin-top:20px"><h3>Sanger</h3></div>
+ <details><summary>Hva er forskjellen på en hypotese og en teori?</summary><p>En hypotese er en antakelse som ikke er testet ennå. En teori er en forklaring som er testet mange ganger og som mange forskere er enige om.</p></details>
+ <details><summary>Hvorfor endrer vi bare én ting om gangen?</summary><p>Ellers vet vi ikke hva som førte til endringen. Det kalles variabelkontroll.</p></details>
+ <div class="box songs mt" data-t="metode"><h3>Sanger</h3></div>
 </div></section>
 
 <!-- TIPS -->
@@ -380,86 +217,34 @@ footer{background:var(--deep);color:#cdd6ea;font-size:14px}
 </div></section>
 </main>
 
-<footer class="band"><div class="wrap"><p>Lykke til på fredag! Spør læreren din hvis noe er uklart.</p></div></footer>
+<footer class="band"><div class="wrap"><p>Gå videre: <a href="pabygg.html">Påbygg</a> · <a href="yrkesfag.html">Yrkesfag</a></p><p>Lykke til på fredag! Spør læreren din hvis noe er uklart.</p></div></footer>
 
+<script src="sanger.js"></script>
 <script>
 {
-/* ===== SANGER: legg inn lenker her. Format: {tittel:"Navn på sang", url:"https://..."} ===== */
-const SANGER = {
-  stivelse: [],
-  radio: [],
-  dna: [],
-  bio: [],
-  em: [],
-  klima: [],
-  forsok: [],
-  tips: []
-};
-
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-for (const el of document.querySelectorAll('.songs')) {
-  const list = (SANGER[el.dataset.t] || []).filter(s => /^https?:\/\//.test(s.url || ''));
-  el.insertAdjacentHTML('beforeend', list.length
-    ? '<ul>' + list.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.tittel || s.url)}</a></li>`).join('') + '</ul>'
-    : '<p class="empty">Læreren legger inn sanger her snart.</p>');
-}
-
-/* Krysningsskjema */
-const pm = document.getElementById('pm'), pf = document.getElementById('pf');
-const pun = document.getElementById('pun'), pres = document.getElementById('pres');
-const drawP = () => {
-  const m = pm.value.split(''), f = pf.value.split('');
-  let html = '<div class="h"></div>' + f.map(a => `<div class="h">Far: ${a}</div>`).join('');
-  let brown = 0;
-  for (const a of m) {
-    html += `<div class="h">Mor: ${a}</div>`;
-    for (const b of f) {
-      const g = [a, b].sort().join('');
-      const br = g.includes('B'); if (br) brown++;
-      html += `<div class="${br ? 'br' : 'bl'}">${g}</div>`;
+/* Atommodell: de 20 første grunnstoffene, med nøytroner i den vanligste isotopen */
+const EL = [['H','Hydrogen',0],['He','Helium',2],['Li','Litium',4],['Be','Beryllium',5],['B','Bor',6],['C','Karbon',6],['N','Nitrogen',7],['O','Oksygen',8],['F','Fluor',10],['Ne','Neon',10],['Na','Natrium',12],['Mg','Magnesium',12],['Al','Aluminium',14],['Si','Silisium',14],['P','Fosfor',16],['S','Svovel',16],['Cl','Klor',18],['Ar','Argon',22],['K','Kalium',20],['Ca','Kalsium',20]];
+const sel = document.getElementById('elsel'), svg = document.getElementById('atomsvg'), info = document.getElementById('atominfo');
+sel.innerHTML = EL.map((e, i) => `<option value="${i}">${i + 1} – ${e[1]} (${e[0]})</option>`).join('');
+sel.value = 5;
+const shells = z => { const cap = [2, 8, 8, 2], out = []; let left = z; for (const c of cap) { if (left <= 0) break; out.push(Math.min(c, left)); left -= c; } return out; };
+const draw = () => {
+  const i = +sel.value, z = i + 1, [sym, name, n] = EL[i], sh = shells(z);
+  const ink = getComputedStyle(document.body).color;
+  let g = '';
+  sh.forEach((cnt, k) => {
+    const r = 52 + k * 30;
+    g += `<circle cx="150" cy="150" r="${r}" fill="none" stroke="${ink}" stroke-opacity=".35" stroke-width="1.5"/>`;
+    for (let j = 0; j < cnt; j++) {
+      const a = (j / cnt) * 2 * Math.PI - Math.PI / 2;
+      g += `<circle cx="${150 + r * Math.cos(a)}" cy="${150 + r * Math.sin(a)}" r="6" fill="#3d8bff"/>`;
     }
-  }
-  pun.innerHTML = html;
-  pres.textContent = `${brown * 25} % brune øyne, ${(4 - brown) * 25} % blå øyne`;
+  });
+  g += `<circle cx="150" cy="150" r="32" fill="#ff6b4a"/><text x="150" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">${z} p⁺</text><text x="150" y="164" text-anchor="middle" font-size="13" fill="#fff">${n} n</text>`;
+  svg.innerHTML = g;
+  info.textContent = `${name} (${sym}): ${z} protoner, ${n} nøytroner, ${z} elektroner. Skall: ${sh.join(', ')}. ${sh[sh.length - 1]} valenselektron${sh[sh.length - 1] === 1 ? '' : 'er'}. Nukleontall ${z + n}.`;
 };
-pm.addEventListener('change', drawP); pf.addEventListener('change', drawP); drawP();
-
-/* Terningforsøk */
-const bars = document.getElementById('bars'), dstat = document.getElementById('dstat');
-let hist = [100];
-const drawD = () => {
-  bars.innerHTML = hist.map(n => `<div style="height:${n}%"><span>${n}</span></div>`).join('');
-  const n = hist[hist.length - 1];
-  dstat.textContent = hist.length === 1 ? '100 terninger klare' : `Kast ${hist.length - 1}: ${n} igjen`;
-};
-document.getElementById('kast').addEventListener('click', () => {
-  const n = hist[hist.length - 1];
-  if (n === 0 || hist.length > 20) return;
-  let left = 0; for (let i = 0; i < n; i++) if (Math.random() * 6 >= 1) left++;
-  hist.push(left); drawD();
-});
-document.getElementById('nullstill').addEventListener('click', () => { hist = [100]; drawD(); });
-drawD();
-
-/* Spekter */
-const SPEC = [
-  ['Radio', '#ffb3b3', 'Radiobølger', 'Lengst bølgelengde (fra centimeter til mange kilometer). Brukes til radio, TV, mobil og wifi. Ikke-ioniserende.'],
-  ['Mikro', '#ffcc99', 'Mikrobølger', 'Mikrobølgeovn, mobilnett, radar. Får vannmolekyler til å svinge, så maten blir varm. Ikke-ioniserende.'],
-  ['IR', '#ffe680', 'Infrarødt (IR)', 'Varmestråling. Varmelamper, fjernkontroll, varmekamera. Jorda sender ut IR – det henger sammen med drivhuseffekten.'],
-  ['Lys', 'linear-gradient(90deg,#ff6b6b,#ffd84a,#7ed957,#5aa9ff,#a77bff)', 'Synlig lys', 'Den lille delen øynene kan se: rødt, oransje, gult, grønt, blått, fiolett. Planter bruker lyset til fotosyntese.'],
-  ['UV', '#c9b3ff', 'Ultrafiolett (UV)', 'Fra sola. Gir D-vitamin, men også solbrenthet og hudkreft. Bruk solkrem. Den kraftigste UV-strålingen er ioniserende.'],
-  ['Røntgen', '#b3c7ff', 'Røntgenstråling', 'Går gjennom hud, men stoppes mer av bein. Brukes på sykehus og i sikkerhetskontroll. Ioniserende.'],
-  ['Gamma', '#9fe0d6', 'Gammastråling', 'Kortest bølgelengde, mest energi. Kommer fra radioaktive kjerner. Brukes i strålebehandling. Ioniserende.']
-];
-const spec = document.getElementById('spec'), info = document.getElementById('specinfo');
-spec.innerHTML = SPEC.map((s, i) => `<button type="button" data-i="${i}" aria-pressed="false" style="background:${s[1]}">${s[0]}</button>`).join('');
-const showS = i => {
-  const s = SPEC[i];
-  for (const b of spec.children) b.setAttribute('aria-pressed', b.dataset.i == i);
-  info.innerHTML = `<h3 style="margin-top:0">${s[2]}</h3><p>${s[3]}</p>`;
-};
-spec.addEventListener('click', e => { const b = e.target.closest('button'); if (b) showS(+b.dataset.i); });
-showS(3);
+sel.addEventListener('change', draw); draw();
 }
 </script>
 </body>
