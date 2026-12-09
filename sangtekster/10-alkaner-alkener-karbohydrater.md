@@ -1,6 +1,6 @@
 # Karbon har fire hender (alkaner, alkener og karbohydrater)
 
-**Tema på nettsiden:** `organisk` (påbygg)
+**Tema på nettsiden:** `organisk` (studieforberedende)
 
 **Style of Music:**
 ```

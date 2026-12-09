@@ -15,18 +15,18 @@ En mobilvennlig studieside som hjelper voksne elever å forberede seg til **munt
 
 Siden er laget for voksne elever som skal opp til muntlig eksamen i naturfag. Elevene kommer fra ulike studieretninger, for eksempel:
 
-- naturfag på **påbygg** til generell studiekompetanse
+- naturfag på **Vg1 studieforberedende**
 - **restaurant- og matfag**
 - **elektro**
 
 Det er lite undervisningstid før eksamen, og elevene har ulik bakgrunn og ulike behov. Derfor trengte de et sted der alle kan repetere på egen hånd, også hjemme og på telefonen kvelden før eksamen.
 
-Påbygg og yrkesfag har **ulike kompetansemål**. Derfor er siden delt i tre:
+Studieforberedende og yrkesfag har **ulike kompetansemål**. Derfor er siden delt i tre:
 
 | Side | Innhold | Forsøk |
 |---|---|---|
 | **Felles** ([`index.html`](index.html)) | Atommodellen (interaktiv), påvisning av stivelse, klima og bærekraft, naturvitenskapelig metode, eksamenstips | Påvisning av stivelse |
-| **Påbygg** ([`pabygg.html`](pabygg.html)) | Alkaner, alkener og karbohydrater · teorier, modeller og Big Bang · bølger og trådløs kommunikasjon · elektromagnetisk stråling · radioaktivitet · stråling og helse · DNA, arv og evolusjon · klima, biologisk mangfold og miljøgifter · bio- og genteknologi og etikk | Stivelse og radioaktivitet (viktigst), isolering av DNA |
+| **Studieforberedende** ([`studieforberedende.html`](studieforberedende.html)) | Alkaner, alkener og karbohydrater · teorier, modeller og Big Bang · bølger og trådløs kommunikasjon · elektromagnetisk stråling · radioaktivitet · stråling og helse · DNA, arv og evolusjon · klima, biologisk mangfold og miljøgifter · bio- og genteknologi og etikk | Stivelse og radioaktivitet (viktigst), isolering av DNA |
 | **Yrkesfag** ([`yrkesfag.html`](yrkesfag.html)) | Felles for yrkesfag: næringsstoffer og kosthold, helse og livsstil, teknologi og bærekraft. **Restaurant- og matfag:** mikroorganismer og mattrygghet, kjøkkenkjemi. **Elektro:** elektrisk energi og effekt, vekselstrøm og likestrøm, energilagring og virkningsgrad, stoffer og strøm | Planpendel, stivelse og issmelting på land og i vann |
 
 Hvert tema viser kompetansemålet det dekker, slik at elevene ser hva de faktisk kan bli spurt om.
@@ -35,7 +35,7 @@ Hvert tema viser kompetansemålet det dekker, slik at elevene ser hva de faktisk
 
 | Del | Innhold |
 |---|---|
-| **Tre deler** | En felles forside og egne sider for påbygg og yrkesfag. Elevene bytter med fanene øverst. |
+| **Tre deler** | En felles forside og egne sider for studieforberedende og yrkesfag. Elevene bytter med fanene øverst. |
 | **Temaer** | Hvert tema har kompetansemål, en kort forklaring, viktige ord, øvingsspørsmål med skjult svar og sanger. |
 | **Forsøk** | Framgangsmåte, resultat, forklaring og feilkilder for forsøkene hver gruppe skal kunne. |
 | **Interaktive øvelser** | Atommodell for de 20 første grunnstoffene, navngiving av hydrokarboner, krysningsskjema, terningsimulering av halveringstid, strålingsspekter, bølgelengdekalkulator, DNA→mRNA, energi i mat og strømforbruk. |
@@ -44,7 +44,7 @@ Hvert tema viser kompetansemålet det dekker, slik at elevene ser hva de faktisk
 ## Pedagogiske valg
 
 - **Klart språk:** korte setninger og forklaring av hvert fagord. Mange voksne elever har norsk som andrespråk.
-- **Tilpasset kompetansemålene:** påbygg og yrkesfag får hver sin side, og yrkesfag har egne deler for restaurant- og matfag og elektro, med eksempler fra yrket.
+- **Tilpasset kompetansemålene:** studieforberedende og yrkesfag får hver sin side, og yrkesfag har egne deler for restaurant- og matfag og elektro, med eksempler fra yrket.
 - **Aktiv læring:** elevene kan prøve seg selv på spørsmål før de ser svaret, og de interaktive øvelsene lar dem se hvordan fenomenene henger sammen. Kalkulatorene for energi i mat og strømforbruk knytter fagstoffet til hverdagen og yrket.
 - **Mobil først:** elevene bruker telefonen, så siden er laget for små skjermer. Den har lettlest skrift (Lexend), store trykkflater og mørk modus.
 - **Sanger:** musikk hjelper på hukommelsen og gjør repetisjonen mer variert.

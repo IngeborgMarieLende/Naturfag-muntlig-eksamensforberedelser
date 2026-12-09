@@ -18,7 +18,7 @@ const SANGER = {
   metode: [],
   tips: [],
 
-  // Påbygg (pabygg.html)
+  // Studieforberedende (studieforberedende.html)
   pforsok: [],
   organisk: [
     { tittel: "Karbon har fire hender", url: "https://suno.com/song/141ee172-e0fe-4fab-aa8d-b018fa83e7a2" }

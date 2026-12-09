@@ -6,14 +6,14 @@ Sanger til temaene på nettsiden. Teksten bruker de samme fagordene og forklarin
 |---|---|---|---|
 | [01-stivelse.md](01-stivelse.md) | Blåsvart | Felles | `stivelse` |
 | [06-klima-og-baerekraft.md](06-klima-og-baerekraft.md) | Kloden vår | Felles | `klima` |
-| [02-radioaktivitet.md](02-radioaktivitet.md) | Alfa, beta, gamma | Påbygg | `radio` |
-| [03-dna-og-arv.md](03-dna-og-arv.md) | Halvparten fra mor | Påbygg | `dna` |
-| [04-bio-og-genteknologi.md](04-bio-og-genteknologi.md) | Gensaksa | Påbygg | `bio` |
-| [05-elektromagnetisk-straling.md](05-elektromagnetisk-straling.md) | Spekteret | Påbygg | `em` |
+| [02-radioaktivitet.md](02-radioaktivitet.md) | Alfa, beta, gamma | Studieforberedende | `radio` |
+| [03-dna-og-arv.md](03-dna-og-arv.md) | Halvparten fra mor | Studieforberedende | `dna` |
+| [04-bio-og-genteknologi.md](04-bio-og-genteknologi.md) | Gensaksa | Studieforberedende | `bio` |
+| [05-elektromagnetisk-straling.md](05-elektromagnetisk-straling.md) | Spekteret | Studieforberedende | `em` |
 | [07-pendel-og-is.md](07-pendel-og-is.md) | Fram og tilbake | Yrkesfag | `forsok` |
 | [08-naeringsstoffer.md](08-naeringsstoffer.md) | På tallerkenen | Yrkesfag | `naering` |
 | [09-atommodellen.md](09-atommodellen.md) | Kjerne i midten | Felles | `atom` |
-| [10-alkaner-alkener-karbohydrater.md](10-alkaner-alkener-karbohydrater.md) | Karbon har fire hender | Påbygg | `organisk` |
+| [10-alkaner-alkener-karbohydrater.md](10-alkaner-alkener-karbohydrater.md) | Karbon har fire hender | Studieforberedende | `organisk` |
 | [11-mikroorganismer.md](11-mikroorganismer.md) | Rent kjøkken | Yrkesfag (RM) | `mikro` |
 | [12-energi-og-strom.md](12-energi-og-strom.md) | Volt, ampere, watt | Yrkesfag (elektro) | `energi`, `strom` |
 | [13-helse-og-livsstil.md](13-helse-og-livsstil.md) | Valgene du tar i dag | Yrkesfag | `helse` |
