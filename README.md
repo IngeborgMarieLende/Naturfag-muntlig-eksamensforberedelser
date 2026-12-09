@@ -25,9 +25,9 @@ Studieforberedende og yrkesfag har **ulike kompetansemål**. Derfor er siden del
 
 | Side | Innhold | Forsøk |
 |---|---|---|
-| **Felles** ([`index.html`](index.html)) | Atommodellen (interaktiv), påvisning av stivelse, klima og bærekraft, naturvitenskapelig metode, eksamenstips | Påvisning av stivelse |
+| **Felles** ([`index.html`](index.html)) | Atommodellen (interaktiv), påvisning av stivelse, klima og bærekraft, næringsstoffer og kosthold (med oppbygningen til karbohydrater, fett og protein), helse og livsstil, naturvitenskapelig metode, eksamenstips | Påvisning av stivelse |
 | **Studieforberedende** ([`studieforberedende.html`](studieforberedende.html)) | Alkaner, alkener og karbohydrater · teorier, modeller og Big Bang · bølger og trådløs kommunikasjon · elektromagnetisk stråling · radioaktivitet · stråling og helse · DNA, arv og evolusjon · klima, biologisk mangfold og miljøgifter · bio- og genteknologi og etikk | Stivelse og radioaktivitet (viktigst), isolering av DNA |
-| **Yrkesfag** ([`yrkesfag.html`](yrkesfag.html)) | Felles for yrkesfag: næringsstoffer og kosthold, helse og livsstil, teknologi og bærekraft. **Restaurant- og matfag:** mikroorganismer og mattrygghet, kjøkkenkjemi. **Elektro:** elektrisk energi og effekt, vekselstrøm og likestrøm, energilagring og virkningsgrad, stoffer og strøm | Planpendel, stivelse og issmelting på land og i vann |
+| **Yrkesfag** ([`yrkesfag.html`](yrkesfag.html)) | Felles for yrkesfag: teknologi og bærekraft. **Restaurant- og matfag:** mikroorganismer og mattrygghet, kjøkkenkjemi. **Elektro:** elektrisk energi og effekt, vekselstrøm og likestrøm, energilagring og virkningsgrad, stoffer og strøm | Planpendel, stivelse og issmelting på land og i vann |
 
 Hvert tema viser kompetansemålet det dekker, slik at elevene ser hva de faktisk kan bli spurt om.
 

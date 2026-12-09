@@ -11,12 +11,12 @@ Sanger til temaene på nettsiden. Teksten bruker de samme fagordene og forklarin
 | [04-bio-og-genteknologi.md](04-bio-og-genteknologi.md) | Gensaksa | Studieforberedende | `bio` |
 | [05-elektromagnetisk-straling.md](05-elektromagnetisk-straling.md) | Spekteret | Studieforberedende | `em` |
 | [07-pendel-og-is.md](07-pendel-og-is.md) | Fram og tilbake | Yrkesfag | `forsok` |
-| [08-naeringsstoffer.md](08-naeringsstoffer.md) | På tallerkenen | Yrkesfag | `naering` |
+| [08-naeringsstoffer.md](08-naeringsstoffer.md) | På tallerkenen | Felles | `naering` |
 | [09-atommodellen.md](09-atommodellen.md) | Kjerne i midten | Felles | `atom` |
 | [10-alkaner-alkener-karbohydrater.md](10-alkaner-alkener-karbohydrater.md) | Karbon har fire hender | Studieforberedende | `organisk` |
 | [11-mikroorganismer.md](11-mikroorganismer.md) | Rent kjøkken | Yrkesfag (RM) | `mikro` |
 | [12-energi-og-strom.md](12-energi-og-strom.md) | Volt, ampere, watt | Yrkesfag (elektro) | `energi`, `strom` |
-| [13-helse-og-livsstil.md](13-helse-og-livsstil.md) | Valgene du tar i dag | Yrkesfag | `helse` |
+| [13-helse-og-livsstil.md](13-helse-og-livsstil.md) | Valgene du tar i dag | Felles | `helse` |
 
 ## Slik bruker du dem i Suno
 
